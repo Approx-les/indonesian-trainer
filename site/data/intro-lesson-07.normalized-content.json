@@ -1,0 +1,2711 @@
+{
+  "schemaVersion": "1.0.0",
+  "contentPackId": "demidyuk-2013-intro-lesson-07",
+  "locale": {
+    "baseLanguage": "id",
+    "explanationLanguage": "ru"
+  },
+  "book": {
+    "id": "demidyuk-2013",
+    "title": "Учебник индонезийского языка. Начальный курс",
+    "authors": [
+      "Людмила Демидюк",
+      "Ахмад Суджаи",
+      "Дженни М. Т. Харджатно"
+    ],
+    "publisher": "Академический учебно-научный центр РА Н-МГУ",
+    "year": 2013,
+    "sourcePdfPath": "C:/Личное/Разобрать с рабочего ноутбука/Личное/Учёба/Индонезийский/Учебник индонезийского языка. Демидюк/demidiuk_l_sudzhai_a_khardzhatno_dmt_uchebnik_indoneziiskogo.pdf",
+    "audioRootPath": "C:/Личное/Разобрать с рабочего ноутбука/Личное/Учёба/Индонезийский/Учебник индонезийского языка. Демидюк/INDONES_Demidyuk_mp3-128"
+  },
+  "importMetadata": {
+    "sourcePdfPath": "C:/Личное/Разобрать с рабочего ноутбука/Личное/Учёба/Индонезийский/Учебник индонезийского языка. Демидюк/demidiuk_l_sudzhai_a_khardzhatno_dmt_uchebnik_indoneziiskogo.pdf",
+    "audioRootPath": "C:/Личное/Разобрать с рабочего ноутбука/Личное/Учёба/Индонезийский/Учебник индонезийского языка. Демидюк/INDONES_Demidyuk_mp3-128",
+    "extractorVersion": "intro-lesson-07-builder-0.1.0",
+    "reviewStatus": "reviewed",
+    "extractedAt": "2026-04-17T14:38:01.261717+00:00"
+  },
+  "lessons": [
+    {
+      "id": "intro-lesson-07",
+      "order": 7,
+      "title": "Урок 7. Предлоги места, направления и дейктика",
+      "lessonType": "phonetic",
+      "sourcePages": {
+        "start": 59,
+        "end": 64
+      },
+      "grammarTopics": [
+        "di",
+        "ke",
+        "dari",
+        "pada",
+        "di antara",
+        "di atas",
+        "di dalam",
+        "di belakang",
+        "di bawah",
+        "di luar",
+        "di depan",
+        "di dekat",
+        "sini",
+        "situ",
+        "sana",
+        "di mana",
+        "ke mana",
+        "dari mana"
+      ],
+      "vocabularyTopics": [
+        "дом",
+        "комната",
+        "мебель",
+        "домашние предметы",
+        "природный ландшафт"
+      ],
+      "exerciseSets": [
+        {
+          "id": "intro-lesson-07-ex-03",
+          "order": 3,
+          "sourceNumber": "3",
+          "title": "Предлоги места и направления",
+          "instructions": "Вставьте вместо точек предлоги di, ke, dari, pada или предложные сочетания di antara, di atas, di dalam, di belakang, di bawah, di luar, di depan, di dekat.",
+          "exerciseType": "fill_in_blank",
+          "interactionMode": "single_item",
+          "answerMode": "normalized",
+          "skillTags": [
+            "prepositions",
+            "location",
+            "direction"
+          ],
+          "ui": {
+            "showOneItemAtATime": true,
+            "shuffleItems": false,
+            "revealCorrectAnswer": true,
+            "allowHints": true
+          },
+          "sourcePages": {
+            "start": 63,
+            "end": 63
+          },
+          "items": [
+            {
+              "id": "intro-lesson-07-ex-03-item-01",
+              "order": 1,
+              "sourceText": "… méja ada gelas, mangkuk, cangkir, séndok dan piring.",
+              "display": {
+                "prompt": "___ méja ada gelas, mangkuk, cangkir, séndok dan piring.",
+                "segments": [
+                  {
+                    "type": "gap",
+                    "slotId": "gap-1",
+                    "placeholder": "ответ",
+                    "width": 9
+                  },
+                  {
+                    "type": "text",
+                    "text": " méja ada gelas, mangkuk, cangkir, séndok dan piring."
+                  }
+                ]
+              },
+              "responseSlots": [
+                {
+                  "slotId": "gap-1",
+                  "label": "Пропуск 1",
+                  "inputType": "text",
+                  "matchStrategy": "exact_normalized",
+                  "normalizationSteps": [
+                    "trim",
+                    "collapse_spaces",
+                    "lowercase",
+                    "strip_terminal_punctuation",
+                    "normalize_unicode"
+                  ],
+                  "acceptedAnswers": [
+                    {
+                      "value": "di atas",
+                      "isPrimary": true
+                    }
+                  ]
+                }
+              ],
+              "difficulty": "easy",
+              "xpReward": 8,
+              "tags": [
+                "preposition",
+                "surface"
+              ]
+            },
+            {
+              "id": "intro-lesson-07-ex-03-item-02",
+              "order": 2,
+              "sourceText": "Buku-buku, majalah-majalah, kamus-kamus, dan kertas ada … lemari.",
+              "display": {
+                "prompt": "Buku-buku, majalah-majalah, kamus-kamus, dan kertas ada ___ lemari.",
+                "segments": [
+                  {
+                    "type": "text",
+                    "text": "Buku-buku, majalah-majalah, kamus-kamus, dan kertas ada "
+                  },
+                  {
+                    "type": "gap",
+                    "slotId": "gap-1",
+                    "placeholder": "ответ",
+                    "width": 10
+                  },
+                  {
+                    "type": "text",
+                    "text": " lemari."
+                  }
+                ]
+              },
+              "responseSlots": [
+                {
+                  "slotId": "gap-1",
+                  "label": "Пропуск 1",
+                  "inputType": "text",
+                  "matchStrategy": "exact_normalized",
+                  "normalizationSteps": [
+                    "trim",
+                    "collapse_spaces",
+                    "lowercase",
+                    "strip_terminal_punctuation",
+                    "normalize_unicode"
+                  ],
+                  "acceptedAnswers": [
+                    {
+                      "value": "di dalam",
+                      "isPrimary": true
+                    }
+                  ]
+                }
+              ],
+              "difficulty": "easy",
+              "xpReward": 8,
+              "tags": [
+                "preposition",
+                "inside"
+              ]
+            },
+            {
+              "id": "intro-lesson-07-ex-03-item-03",
+              "order": 3,
+              "sourceText": "… jendéla ada apa?",
+              "display": {
+                "prompt": "___ jendéla ada apa?",
+                "segments": [
+                  {
+                    "type": "gap",
+                    "slotId": "gap-1",
+                    "placeholder": "ответ",
+                    "width": 10
+                  },
+                  {
+                    "type": "text",
+                    "text": " jendéla ada apa?"
+                  }
+                ]
+              },
+              "responseSlots": [
+                {
+                  "slotId": "gap-1",
+                  "label": "Пропуск 1",
+                  "inputType": "text",
+                  "matchStrategy": "exact_normalized",
+                  "normalizationSteps": [
+                    "trim",
+                    "collapse_spaces",
+                    "lowercase",
+                    "strip_terminal_punctuation",
+                    "normalize_unicode"
+                  ],
+                  "acceptedAnswers": [
+                    {
+                      "value": "di dekat",
+                      "isPrimary": true
+                    }
+                  ]
+                }
+              ],
+              "difficulty": "easy",
+              "xpReward": 8,
+              "tags": [
+                "preposition",
+                "near"
+              ]
+            },
+            {
+              "id": "intro-lesson-07-ex-03-item-04",
+              "order": 4,
+              "sourceText": "Karpét ada … lantai dan … dinding.",
+              "display": {
+                "prompt": "Karpét ada ___ lantai dan ___ dinding.",
+                "segments": [
+                  {
+                    "type": "text",
+                    "text": "Karpét ada "
+                  },
+                  {
+                    "type": "gap",
+                    "slotId": "gap-1",
+                    "placeholder": "ответ",
+                    "width": 6
+                  },
+                  {
+                    "type": "text",
+                    "text": " lantai dan "
+                  },
+                  {
+                    "type": "gap",
+                    "slotId": "gap-2",
+                    "placeholder": "ответ",
+                    "width": 6
+                  },
+                  {
+                    "type": "text",
+                    "text": " dinding."
+                  }
+                ]
+              },
+              "responseSlots": [
+                {
+                  "slotId": "gap-1",
+                  "label": "Пропуск 1",
+                  "inputType": "text",
+                  "matchStrategy": "exact_normalized",
+                  "normalizationSteps": [
+                    "trim",
+                    "collapse_spaces",
+                    "lowercase",
+                    "strip_terminal_punctuation",
+                    "normalize_unicode"
+                  ],
+                  "acceptedAnswers": [
+                    {
+                      "value": "di",
+                      "isPrimary": true
+                    }
+                  ]
+                },
+                {
+                  "slotId": "gap-2",
+                  "label": "Пропуск 2",
+                  "inputType": "text",
+                  "matchStrategy": "exact_normalized",
+                  "normalizationSteps": [
+                    "trim",
+                    "collapse_spaces",
+                    "lowercase",
+                    "strip_terminal_punctuation",
+                    "normalize_unicode"
+                  ],
+                  "acceptedAnswers": [
+                    {
+                      "value": "di",
+                      "isPrimary": true
+                    }
+                  ]
+                }
+              ],
+              "difficulty": "medium",
+              "xpReward": 12,
+              "tags": [
+                "preposition",
+                "basic_location"
+              ]
+            },
+            {
+              "id": "intro-lesson-07-ex-03-item-05",
+              "order": 5,
+              "sourceText": "… pintu rumah Anda ada apa?",
+              "display": {
+                "prompt": "___ pintu rumah Anda ada apa?",
+                "segments": [
+                  {
+                    "type": "gap",
+                    "slotId": "gap-1",
+                    "placeholder": "ответ",
+                    "width": 10
+                  },
+                  {
+                    "type": "text",
+                    "text": " pintu rumah Anda ada apa?"
+                  }
+                ]
+              },
+              "responseSlots": [
+                {
+                  "slotId": "gap-1",
+                  "label": "Пропуск 1",
+                  "inputType": "text",
+                  "matchStrategy": "exact_normalized",
+                  "normalizationSteps": [
+                    "trim",
+                    "collapse_spaces",
+                    "lowercase",
+                    "strip_terminal_punctuation",
+                    "normalize_unicode"
+                  ],
+                  "acceptedAnswers": [
+                    {
+                      "value": "di depan",
+                      "isPrimary": true
+                    }
+                  ]
+                }
+              ],
+              "difficulty": "easy",
+              "xpReward": 8,
+              "tags": [
+                "preposition",
+                "front"
+              ]
+            },
+            {
+              "id": "intro-lesson-07-ex-03-item-06",
+              "order": 6,
+              "sourceText": "… méja tempat sampah.",
+              "display": {
+                "prompt": "___ méja tempat sampah.",
+                "segments": [
+                  {
+                    "type": "gap",
+                    "slotId": "gap-1",
+                    "placeholder": "ответ",
+                    "width": 10
+                  },
+                  {
+                    "type": "text",
+                    "text": " méja tempat sampah."
+                  }
+                ]
+              },
+              "responseSlots": [
+                {
+                  "slotId": "gap-1",
+                  "label": "Пропуск 1",
+                  "inputType": "text",
+                  "matchStrategy": "exact_normalized",
+                  "normalizationSteps": [
+                    "trim",
+                    "collapse_spaces",
+                    "lowercase",
+                    "strip_terminal_punctuation",
+                    "normalize_unicode"
+                  ],
+                  "acceptedAnswers": [
+                    {
+                      "value": "di bawah",
+                      "isPrimary": true
+                    }
+                  ]
+                }
+              ],
+              "difficulty": "easy",
+              "xpReward": 8,
+              "tags": [
+                "preposition",
+                "under"
+              ]
+            },
+            {
+              "id": "intro-lesson-07-ex-03-item-07",
+              "order": 7,
+              "sourceText": "Surat itu ada …ku.",
+              "display": {
+                "prompt": "Surat itu ada ___ku.",
+                "segments": [
+                  {
+                    "type": "text",
+                    "text": "Surat itu ada "
+                  },
+                  {
+                    "type": "gap",
+                    "slotId": "gap-1",
+                    "placeholder": "ответ",
+                    "width": 6
+                  },
+                  {
+                    "type": "text",
+                    "text": "ku."
+                  }
+                ]
+              },
+              "responseSlots": [
+                {
+                  "slotId": "gap-1",
+                  "label": "Пропуск 1",
+                  "inputType": "text",
+                  "matchStrategy": "exact_normalized",
+                  "normalizationSteps": [
+                    "trim",
+                    "collapse_spaces",
+                    "lowercase",
+                    "strip_terminal_punctuation",
+                    "normalize_unicode"
+                  ],
+                  "acceptedAnswers": [
+                    {
+                      "value": "pada",
+                      "isPrimary": true
+                    }
+                  ]
+                }
+              ],
+              "difficulty": "medium",
+              "xpReward": 10,
+              "explanation": "В этом упражнении проверяется только пропущенная часть перед уже данным 'ku'.",
+              "tags": [
+                "preposition",
+                "clitic"
+              ]
+            },
+            {
+              "id": "intro-lesson-07-ex-03-item-08",
+              "order": 8,
+              "sourceText": "Majalahmu itu ada … laci méja sana.",
+              "display": {
+                "prompt": "Majalahmu itu ada ___ laci méja sana.",
+                "segments": [
+                  {
+                    "type": "text",
+                    "text": "Majalahmu itu ada "
+                  },
+                  {
+                    "type": "gap",
+                    "slotId": "gap-1",
+                    "placeholder": "ответ",
+                    "width": 10
+                  },
+                  {
+                    "type": "text",
+                    "text": " laci méja sana."
+                  }
+                ]
+              },
+              "responseSlots": [
+                {
+                  "slotId": "gap-1",
+                  "label": "Пропуск 1",
+                  "inputType": "text",
+                  "matchStrategy": "exact_normalized",
+                  "normalizationSteps": [
+                    "trim",
+                    "collapse_spaces",
+                    "lowercase",
+                    "strip_terminal_punctuation",
+                    "normalize_unicode"
+                  ],
+                  "acceptedAnswers": [
+                    {
+                      "value": "di dalam",
+                      "isPrimary": true
+                    }
+                  ]
+                }
+              ],
+              "difficulty": "easy",
+              "xpReward": 8,
+              "tags": [
+                "preposition",
+                "inside"
+              ]
+            },
+            {
+              "id": "intro-lesson-07-ex-03-item-09",
+              "order": 9,
+              "sourceText": "Pohon jambu dan nangka ada … rumahnya.",
+              "display": {
+                "prompt": "Pohon jambu dan nangka ada ___ rumahnya.",
+                "segments": [
+                  {
+                    "type": "text",
+                    "text": "Pohon jambu dan nangka ada "
+                  },
+                  {
+                    "type": "gap",
+                    "slotId": "gap-1",
+                    "placeholder": "ответ",
+                    "width": 9
+                  },
+                  {
+                    "type": "text",
+                    "text": " rumahnya."
+                  }
+                ]
+              },
+              "responseSlots": [
+                {
+                  "slotId": "gap-1",
+                  "label": "Пропуск 1",
+                  "inputType": "text",
+                  "matchStrategy": "exact_normalized",
+                  "normalizationSteps": [
+                    "trim",
+                    "collapse_spaces",
+                    "lowercase",
+                    "strip_terminal_punctuation",
+                    "normalize_unicode"
+                  ],
+                  "acceptedAnswers": [
+                    {
+                      "value": "di luar",
+                      "isPrimary": true
+                    }
+                  ]
+                }
+              ],
+              "difficulty": "easy",
+              "xpReward": 8,
+              "tags": [
+                "preposition",
+                "outside"
+              ]
+            },
+            {
+              "id": "intro-lesson-07-ex-03-item-10",
+              "order": 10,
+              "sourceText": "Kakék duduk … ruang tengah.",
+              "display": {
+                "prompt": "Kakék duduk ___ ruang tengah.",
+                "segments": [
+                  {
+                    "type": "text",
+                    "text": "Kakék duduk "
+                  },
+                  {
+                    "type": "gap",
+                    "slotId": "gap-1",
+                    "placeholder": "ответ",
+                    "width": 6
+                  },
+                  {
+                    "type": "text",
+                    "text": " ruang tengah."
+                  }
+                ]
+              },
+              "responseSlots": [
+                {
+                  "slotId": "gap-1",
+                  "label": "Пропуск 1",
+                  "inputType": "text",
+                  "matchStrategy": "exact_normalized",
+                  "normalizationSteps": [
+                    "trim",
+                    "collapse_spaces",
+                    "lowercase",
+                    "strip_terminal_punctuation",
+                    "normalize_unicode"
+                  ],
+                  "acceptedAnswers": [
+                    {
+                      "value": "di",
+                      "isPrimary": true
+                    }
+                  ]
+                }
+              ],
+              "difficulty": "easy",
+              "xpReward": 8,
+              "tags": [
+                "preposition",
+                "basic_location"
+              ]
+            },
+            {
+              "id": "intro-lesson-07-ex-03-item-11",
+              "order": 11,
+              "sourceText": "Kalian pergi … gunung dan danau.",
+              "display": {
+                "prompt": "Kalian pergi ___ gunung dan danau.",
+                "segments": [
+                  {
+                    "type": "text",
+                    "text": "Kalian pergi "
+                  },
+                  {
+                    "type": "gap",
+                    "slotId": "gap-1",
+                    "placeholder": "ответ",
+                    "width": 6
+                  },
+                  {
+                    "type": "text",
+                    "text": " gunung dan danau."
+                  }
+                ]
+              },
+              "responseSlots": [
+                {
+                  "slotId": "gap-1",
+                  "label": "Пропуск 1",
+                  "inputType": "text",
+                  "matchStrategy": "exact_normalized",
+                  "normalizationSteps": [
+                    "trim",
+                    "collapse_spaces",
+                    "lowercase",
+                    "strip_terminal_punctuation",
+                    "normalize_unicode"
+                  ],
+                  "acceptedAnswers": [
+                    {
+                      "value": "ke",
+                      "isPrimary": true
+                    }
+                  ]
+                }
+              ],
+              "difficulty": "easy",
+              "xpReward": 8,
+              "tags": [
+                "preposition",
+                "direction"
+              ]
+            },
+            {
+              "id": "intro-lesson-07-ex-03-item-12",
+              "order": 12,
+              "sourceText": "Aku pergi … rumah.",
+              "display": {
+                "prompt": "Aku pergi ___ rumah.",
+                "segments": [
+                  {
+                    "type": "text",
+                    "text": "Aku pergi "
+                  },
+                  {
+                    "type": "gap",
+                    "slotId": "gap-1",
+                    "placeholder": "ответ",
+                    "width": 6
+                  },
+                  {
+                    "type": "text",
+                    "text": " rumah."
+                  }
+                ]
+              },
+              "responseSlots": [
+                {
+                  "slotId": "gap-1",
+                  "label": "Пропуск 1",
+                  "inputType": "text",
+                  "matchStrategy": "exact_normalized",
+                  "normalizationSteps": [
+                    "trim",
+                    "collapse_spaces",
+                    "lowercase",
+                    "strip_terminal_punctuation",
+                    "normalize_unicode"
+                  ],
+                  "acceptedAnswers": [
+                    {
+                      "value": "ke",
+                      "isPrimary": true
+                    }
+                  ]
+                }
+              ],
+              "difficulty": "easy",
+              "xpReward": 8,
+              "tags": [
+                "preposition",
+                "direction"
+              ]
+            },
+            {
+              "id": "intro-lesson-07-ex-03-item-13",
+              "order": 13,
+              "sourceText": "… rumah ada pohon pepaya.",
+              "display": {
+                "prompt": "___ rumah ada pohon pepaya.",
+                "segments": [
+                  {
+                    "type": "gap",
+                    "slotId": "gap-1",
+                    "placeholder": "ответ",
+                    "width": 9
+                  },
+                  {
+                    "type": "text",
+                    "text": " rumah ada pohon pepaya."
+                  }
+                ]
+              },
+              "responseSlots": [
+                {
+                  "slotId": "gap-1",
+                  "label": "Пропуск 1",
+                  "inputType": "text",
+                  "matchStrategy": "exact_normalized",
+                  "normalizationSteps": [
+                    "trim",
+                    "collapse_spaces",
+                    "lowercase",
+                    "strip_terminal_punctuation",
+                    "normalize_unicode"
+                  ],
+                  "acceptedAnswers": [
+                    {
+                      "value": "di luar",
+                      "isPrimary": true
+                    }
+                  ]
+                }
+              ],
+              "difficulty": "easy",
+              "xpReward": 8,
+              "tags": [
+                "preposition",
+                "outside"
+              ]
+            },
+            {
+              "id": "intro-lesson-07-ex-03-item-14",
+              "order": 14,
+              "sourceText": "… sungai ada pabrik mobil.",
+              "display": {
+                "prompt": "___ sungai ada pabrik mobil.",
+                "segments": [
+                  {
+                    "type": "gap",
+                    "slotId": "gap-1",
+                    "placeholder": "ответ",
+                    "width": 10
+                  },
+                  {
+                    "type": "text",
+                    "text": " sungai ada pabrik mobil."
+                  }
+                ]
+              },
+              "responseSlots": [
+                {
+                  "slotId": "gap-1",
+                  "label": "Пропуск 1",
+                  "inputType": "text",
+                  "matchStrategy": "exact_normalized",
+                  "normalizationSteps": [
+                    "trim",
+                    "collapse_spaces",
+                    "lowercase",
+                    "strip_terminal_punctuation",
+                    "normalize_unicode"
+                  ],
+                  "acceptedAnswers": [
+                    {
+                      "value": "di dekat",
+                      "isPrimary": true
+                    }
+                  ]
+                }
+              ],
+              "difficulty": "easy",
+              "xpReward": 8,
+              "tags": [
+                "preposition",
+                "near"
+              ]
+            },
+            {
+              "id": "intro-lesson-07-ex-03-item-15",
+              "order": 15,
+              "sourceText": "Murid-murid pulang … sekolah.",
+              "display": {
+                "prompt": "Murid-murid pulang ___ sekolah.",
+                "segments": [
+                  {
+                    "type": "text",
+                    "text": "Murid-murid pulang "
+                  },
+                  {
+                    "type": "gap",
+                    "slotId": "gap-1",
+                    "placeholder": "ответ",
+                    "width": 6
+                  },
+                  {
+                    "type": "text",
+                    "text": " sekolah."
+                  }
+                ]
+              },
+              "responseSlots": [
+                {
+                  "slotId": "gap-1",
+                  "label": "Пропуск 1",
+                  "inputType": "text",
+                  "matchStrategy": "exact_normalized",
+                  "normalizationSteps": [
+                    "trim",
+                    "collapse_spaces",
+                    "lowercase",
+                    "strip_terminal_punctuation",
+                    "normalize_unicode"
+                  ],
+                  "acceptedAnswers": [
+                    {
+                      "value": "dari",
+                      "isPrimary": true
+                    }
+                  ]
+                }
+              ],
+              "difficulty": "easy",
+              "xpReward": 8,
+              "tags": [
+                "preposition",
+                "origin"
+              ]
+            },
+            {
+              "id": "intro-lesson-07-ex-03-item-16",
+              "order": 16,
+              "sourceText": "Ibu dan ayah datang … kampung.",
+              "display": {
+                "prompt": "Ibu dan ayah datang ___ kampung.",
+                "segments": [
+                  {
+                    "type": "text",
+                    "text": "Ibu dan ayah datang "
+                  },
+                  {
+                    "type": "gap",
+                    "slotId": "gap-1",
+                    "placeholder": "ответ",
+                    "width": 6
+                  },
+                  {
+                    "type": "text",
+                    "text": " kampung."
+                  }
+                ]
+              },
+              "responseSlots": [
+                {
+                  "slotId": "gap-1",
+                  "label": "Пропуск 1",
+                  "inputType": "text",
+                  "matchStrategy": "exact_normalized",
+                  "normalizationSteps": [
+                    "trim",
+                    "collapse_spaces",
+                    "lowercase",
+                    "strip_terminal_punctuation",
+                    "normalize_unicode"
+                  ],
+                  "acceptedAnswers": [
+                    {
+                      "value": "dari",
+                      "isPrimary": true
+                    }
+                  ]
+                }
+              ],
+              "difficulty": "easy",
+              "xpReward": 8,
+              "tags": [
+                "preposition",
+                "origin"
+              ]
+            },
+            {
+              "id": "intro-lesson-07-ex-03-item-17",
+              "order": 17,
+              "sourceText": "Gubuk itu ada … hutan dan danau.",
+              "display": {
+                "prompt": "Gubuk itu ada ___ hutan dan danau.",
+                "segments": [
+                  {
+                    "type": "text",
+                    "text": "Gubuk itu ada "
+                  },
+                  {
+                    "type": "gap",
+                    "slotId": "gap-1",
+                    "placeholder": "ответ",
+                    "width": 11
+                  },
+                  {
+                    "type": "text",
+                    "text": " hutan dan danau."
+                  }
+                ]
+              },
+              "responseSlots": [
+                {
+                  "slotId": "gap-1",
+                  "label": "Пропуск 1",
+                  "inputType": "text",
+                  "matchStrategy": "exact_normalized",
+                  "normalizationSteps": [
+                    "trim",
+                    "collapse_spaces",
+                    "lowercase",
+                    "strip_terminal_punctuation",
+                    "normalize_unicode"
+                  ],
+                  "acceptedAnswers": [
+                    {
+                      "value": "di antara",
+                      "isPrimary": true
+                    }
+                  ]
+                }
+              ],
+              "difficulty": "easy",
+              "xpReward": 8,
+              "tags": [
+                "preposition",
+                "between"
+              ]
+            },
+            {
+              "id": "intro-lesson-07-ex-03-item-18",
+              "order": 18,
+              "sourceText": "Ada apa … toko dan pasar?",
+              "display": {
+                "prompt": "Ada apa ___ toko dan pasar?",
+                "segments": [
+                  {
+                    "type": "text",
+                    "text": "Ada apa "
+                  },
+                  {
+                    "type": "gap",
+                    "slotId": "gap-1",
+                    "placeholder": "ответ",
+                    "width": 11
+                  },
+                  {
+                    "type": "text",
+                    "text": " toko dan pasar?"
+                  }
+                ]
+              },
+              "responseSlots": [
+                {
+                  "slotId": "gap-1",
+                  "label": "Пропуск 1",
+                  "inputType": "text",
+                  "matchStrategy": "exact_normalized",
+                  "normalizationSteps": [
+                    "trim",
+                    "collapse_spaces",
+                    "lowercase",
+                    "strip_terminal_punctuation",
+                    "normalize_unicode"
+                  ],
+                  "acceptedAnswers": [
+                    {
+                      "value": "di antara",
+                      "isPrimary": true
+                    }
+                  ]
+                }
+              ],
+              "difficulty": "easy",
+              "xpReward": 8,
+              "tags": [
+                "preposition",
+                "between"
+              ]
+            },
+            {
+              "id": "intro-lesson-07-ex-03-item-19",
+              "order": 19,
+              "sourceText": "Cucu duduk … méja.",
+              "display": {
+                "prompt": "Cucu duduk ___ méja.",
+                "segments": [
+                  {
+                    "type": "text",
+                    "text": "Cucu duduk "
+                  },
+                  {
+                    "type": "gap",
+                    "slotId": "gap-1",
+                    "placeholder": "ответ",
+                    "width": 10
+                  },
+                  {
+                    "type": "text",
+                    "text": " méja."
+                  }
+                ]
+              },
+              "responseSlots": [
+                {
+                  "slotId": "gap-1",
+                  "label": "Пропуск 1",
+                  "inputType": "text",
+                  "matchStrategy": "exact_normalized",
+                  "normalizationSteps": [
+                    "trim",
+                    "collapse_spaces",
+                    "lowercase",
+                    "strip_terminal_punctuation",
+                    "normalize_unicode"
+                  ],
+                  "acceptedAnswers": [
+                    {
+                      "value": "di dekat",
+                      "isPrimary": true
+                    }
+                  ]
+                }
+              ],
+              "difficulty": "easy",
+              "xpReward": 8,
+              "tags": [
+                "preposition",
+                "near"
+              ]
+            },
+            {
+              "id": "intro-lesson-07-ex-03-item-20",
+              "order": 20,
+              "sourceText": "Kamus bahasa Rusia-Indonésia ada … buku dan majalah-majalah.",
+              "display": {
+                "prompt": "Kamus bahasa Rusia-Indonésia ada ___ buku dan majalah-majalah.",
+                "segments": [
+                  {
+                    "type": "text",
+                    "text": "Kamus bahasa Rusia-Indonésia ada "
+                  },
+                  {
+                    "type": "gap",
+                    "slotId": "gap-1",
+                    "placeholder": "ответ",
+                    "width": 11
+                  },
+                  {
+                    "type": "text",
+                    "text": " buku dan majalah-majalah."
+                  }
+                ]
+              },
+              "responseSlots": [
+                {
+                  "slotId": "gap-1",
+                  "label": "Пропуск 1",
+                  "inputType": "text",
+                  "matchStrategy": "exact_normalized",
+                  "normalizationSteps": [
+                    "trim",
+                    "collapse_spaces",
+                    "lowercase",
+                    "strip_terminal_punctuation",
+                    "normalize_unicode"
+                  ],
+                  "acceptedAnswers": [
+                    {
+                      "value": "di antara",
+                      "isPrimary": true
+                    }
+                  ]
+                }
+              ],
+              "difficulty": "easy",
+              "xpReward": 8,
+              "tags": [
+                "preposition",
+                "between"
+              ]
+            },
+            {
+              "id": "intro-lesson-07-ex-03-item-21",
+              "order": 21,
+              "sourceText": "… dapur nénék minum téh.",
+              "display": {
+                "prompt": "___ dapur nénék minum téh.",
+                "segments": [
+                  {
+                    "type": "gap",
+                    "slotId": "gap-1",
+                    "placeholder": "ответ",
+                    "width": 6
+                  },
+                  {
+                    "type": "text",
+                    "text": " dapur nénék minum téh."
+                  }
+                ]
+              },
+              "responseSlots": [
+                {
+                  "slotId": "gap-1",
+                  "label": "Пропуск 1",
+                  "inputType": "text",
+                  "matchStrategy": "exact_normalized",
+                  "normalizationSteps": [
+                    "trim",
+                    "collapse_spaces",
+                    "lowercase",
+                    "strip_terminal_punctuation",
+                    "normalize_unicode"
+                  ],
+                  "acceptedAnswers": [
+                    {
+                      "value": "di",
+                      "isPrimary": true
+                    }
+                  ]
+                }
+              ],
+              "difficulty": "easy",
+              "xpReward": 8,
+              "tags": [
+                "preposition",
+                "basic_location"
+              ]
+            },
+            {
+              "id": "intro-lesson-07-ex-03-item-22",
+              "order": 22,
+              "sourceText": "… ruang tengah kakék minum kopi.",
+              "display": {
+                "prompt": "___ ruang tengah kakék minum kopi.",
+                "segments": [
+                  {
+                    "type": "gap",
+                    "slotId": "gap-1",
+                    "placeholder": "ответ",
+                    "width": 6
+                  },
+                  {
+                    "type": "text",
+                    "text": " ruang tengah kakék minum kopi."
+                  }
+                ]
+              },
+              "responseSlots": [
+                {
+                  "slotId": "gap-1",
+                  "label": "Пропуск 1",
+                  "inputType": "text",
+                  "matchStrategy": "exact_normalized",
+                  "normalizationSteps": [
+                    "trim",
+                    "collapse_spaces",
+                    "lowercase",
+                    "strip_terminal_punctuation",
+                    "normalize_unicode"
+                  ],
+                  "acceptedAnswers": [
+                    {
+                      "value": "di",
+                      "isPrimary": true
+                    }
+                  ]
+                }
+              ],
+              "difficulty": "easy",
+              "xpReward": 8,
+              "tags": [
+                "preposition",
+                "basic_location"
+              ]
+            },
+            {
+              "id": "intro-lesson-07-ex-03-item-23",
+              "order": 23,
+              "sourceText": "Kerbau dan bangau … padang.",
+              "display": {
+                "prompt": "Kerbau dan bangau ___ padang.",
+                "segments": [
+                  {
+                    "type": "text",
+                    "text": "Kerbau dan bangau "
+                  },
+                  {
+                    "type": "gap",
+                    "slotId": "gap-1",
+                    "placeholder": "ответ",
+                    "width": 6
+                  },
+                  {
+                    "type": "text",
+                    "text": " padang."
+                  }
+                ]
+              },
+              "responseSlots": [
+                {
+                  "slotId": "gap-1",
+                  "label": "Пропуск 1",
+                  "inputType": "text",
+                  "matchStrategy": "exact_normalized",
+                  "normalizationSteps": [
+                    "trim",
+                    "collapse_spaces",
+                    "lowercase",
+                    "strip_terminal_punctuation",
+                    "normalize_unicode"
+                  ],
+                  "acceptedAnswers": [
+                    {
+                      "value": "di",
+                      "isPrimary": true
+                    }
+                  ]
+                }
+              ],
+              "difficulty": "easy",
+              "xpReward": 8,
+              "tags": [
+                "preposition",
+                "basic_location"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "intro-lesson-07-ex-04",
+          "order": 4,
+          "sourceNumber": "4",
+          "title": "Sini, situ, sana",
+          "instructions": "Вставьте вместо точек слова sini, situ, sana или их сочетания с предлогами di, ke, dari.",
+          "exerciseType": "fill_in_blank",
+          "interactionMode": "single_item",
+          "answerMode": "normalized",
+          "skillTags": [
+            "deixis",
+            "sini",
+            "situ",
+            "sana"
+          ],
+          "ui": {
+            "showOneItemAtATime": true,
+            "shuffleItems": false,
+            "revealCorrectAnswer": true,
+            "allowHints": true
+          },
+          "sourcePages": {
+            "start": 63,
+            "end": 63
+          },
+          "items": [
+            {
+              "id": "intro-lesson-07-ex-04-item-01",
+              "order": 1,
+              "sourceText": "Beliau pergi ….",
+              "display": {
+                "prompt": "Beliau pergi ___.",
+                "segments": [
+                  {
+                    "type": "text",
+                    "text": "Beliau pergi "
+                  },
+                  {
+                    "type": "gap",
+                    "slotId": "gap-1",
+                    "placeholder": "ответ",
+                    "width": 9
+                  },
+                  {
+                    "type": "text",
+                    "text": "."
+                  }
+                ],
+                "translationHint": "туда"
+              },
+              "responseSlots": [
+                {
+                  "slotId": "gap-1",
+                  "label": "Пропуск 1",
+                  "inputType": "text",
+                  "matchStrategy": "exact_normalized",
+                  "normalizationSteps": [
+                    "trim",
+                    "collapse_spaces",
+                    "lowercase",
+                    "strip_terminal_punctuation",
+                    "normalize_unicode"
+                  ],
+                  "acceptedAnswers": [
+                    {
+                      "value": "ke sana",
+                      "isPrimary": true
+                    }
+                  ]
+                }
+              ],
+              "difficulty": "medium",
+              "xpReward": 10,
+              "tags": [
+                "deixis",
+                "direction"
+              ]
+            },
+            {
+              "id": "intro-lesson-07-ex-04-item-02",
+              "order": 2,
+              "sourceText": "Adikku pulang ….",
+              "display": {
+                "prompt": "Adikku pulang ___.",
+                "segments": [
+                  {
+                    "type": "text",
+                    "text": "Adikku pulang "
+                  },
+                  {
+                    "type": "gap",
+                    "slotId": "gap-1",
+                    "placeholder": "ответ",
+                    "width": 11
+                  },
+                  {
+                    "type": "text",
+                    "text": "."
+                  }
+                ],
+                "translationHint": "оттуда"
+              },
+              "responseSlots": [
+                {
+                  "slotId": "gap-1",
+                  "label": "Пропуск 1",
+                  "inputType": "text",
+                  "matchStrategy": "exact_normalized",
+                  "normalizationSteps": [
+                    "trim",
+                    "collapse_spaces",
+                    "lowercase",
+                    "strip_terminal_punctuation",
+                    "normalize_unicode"
+                  ],
+                  "acceptedAnswers": [
+                    {
+                      "value": "dari sana",
+                      "isPrimary": true
+                    }
+                  ]
+                }
+              ],
+              "difficulty": "medium",
+              "xpReward": 10,
+              "tags": [
+                "deixis",
+                "origin"
+              ]
+            },
+            {
+              "id": "intro-lesson-07-ex-04-item-03",
+              "order": 3,
+              "sourceText": "Tas Anda ada ….",
+              "display": {
+                "prompt": "Tas Anda ada ___.",
+                "segments": [
+                  {
+                    "type": "text",
+                    "text": "Tas Anda ada "
+                  },
+                  {
+                    "type": "gap",
+                    "slotId": "gap-1",
+                    "placeholder": "ответ",
+                    "width": 9
+                  },
+                  {
+                    "type": "text",
+                    "text": "."
+                  }
+                ],
+                "translationHint": "здесь"
+              },
+              "responseSlots": [
+                {
+                  "slotId": "gap-1",
+                  "label": "Пропуск 1",
+                  "inputType": "text",
+                  "matchStrategy": "exact_normalized",
+                  "normalizationSteps": [
+                    "trim",
+                    "collapse_spaces",
+                    "lowercase",
+                    "strip_terminal_punctuation",
+                    "normalize_unicode"
+                  ],
+                  "acceptedAnswers": [
+                    {
+                      "value": "di sini",
+                      "isPrimary": true
+                    }
+                  ]
+                }
+              ],
+              "difficulty": "easy",
+              "xpReward": 8,
+              "tags": [
+                "deixis",
+                "location"
+              ]
+            },
+            {
+              "id": "intro-lesson-07-ex-04-item-04",
+              "order": 4,
+              "sourceText": "Dia tinggal ….",
+              "display": {
+                "prompt": "Dia tinggal ___.",
+                "segments": [
+                  {
+                    "type": "text",
+                    "text": "Dia tinggal "
+                  },
+                  {
+                    "type": "gap",
+                    "slotId": "gap-1",
+                    "placeholder": "ответ",
+                    "width": 9
+                  },
+                  {
+                    "type": "text",
+                    "text": "."
+                  }
+                ],
+                "translationHint": "там, далеко от обоих собеседников"
+              },
+              "responseSlots": [
+                {
+                  "slotId": "gap-1",
+                  "label": "Пропуск 1",
+                  "inputType": "text",
+                  "matchStrategy": "exact_normalized",
+                  "normalizationSteps": [
+                    "trim",
+                    "collapse_spaces",
+                    "lowercase",
+                    "strip_terminal_punctuation",
+                    "normalize_unicode"
+                  ],
+                  "acceptedAnswers": [
+                    {
+                      "value": "di sana",
+                      "isPrimary": true
+                    }
+                  ]
+                }
+              ],
+              "difficulty": "medium",
+              "xpReward": 10,
+              "tags": [
+                "deixis",
+                "location"
+              ]
+            },
+            {
+              "id": "intro-lesson-07-ex-04-item-05",
+              "order": 5,
+              "sourceText": "Kamus bahasa Rusia-Indonésia ada … di dekat méjamu.",
+              "display": {
+                "prompt": "Kamus bahasa Rusia-Indonésia ada ___ di dekat méjamu.",
+                "segments": [
+                  {
+                    "type": "text",
+                    "text": "Kamus bahasa Rusia-Indonésia ada "
+                  },
+                  {
+                    "type": "gap",
+                    "slotId": "gap-1",
+                    "placeholder": "ответ",
+                    "width": 9
+                  },
+                  {
+                    "type": "text",
+                    "text": " di dekat méjamu."
+                  }
+                ],
+                "translationHint": "там, рядом с твоим столом"
+              },
+              "responseSlots": [
+                {
+                  "slotId": "gap-1",
+                  "label": "Пропуск 1",
+                  "inputType": "text",
+                  "matchStrategy": "exact_normalized",
+                  "normalizationSteps": [
+                    "trim",
+                    "collapse_spaces",
+                    "lowercase",
+                    "strip_terminal_punctuation",
+                    "normalize_unicode"
+                  ],
+                  "acceptedAnswers": [
+                    {
+                      "value": "di situ",
+                      "isPrimary": true
+                    },
+                    {
+                      "value": "di sana",
+                      "isPrimary": false
+                    }
+                  ]
+                }
+              ],
+              "difficulty": "hard",
+              "xpReward": 12,
+              "hints": [
+                "Здесь место соотнесено со столом собеседника."
+              ],
+              "tags": [
+                "deixis",
+                "listener_anchor"
+              ]
+            },
+            {
+              "id": "intro-lesson-07-ex-04-item-06",
+              "order": 6,
+              "sourceText": "Murid-murid itu datang dari sekolah ….",
+              "display": {
+                "prompt": "Murid-murid itu datang dari sekolah ___.",
+                "segments": [
+                  {
+                    "type": "text",
+                    "text": "Murid-murid itu datang dari sekolah "
+                  },
+                  {
+                    "type": "gap",
+                    "slotId": "gap-1",
+                    "placeholder": "ответ",
+                    "width": 6
+                  },
+                  {
+                    "type": "text",
+                    "text": "."
+                  }
+                ],
+                "translationHint": "оттуда"
+              },
+              "responseSlots": [
+                {
+                  "slotId": "gap-1",
+                  "label": "Пропуск 1",
+                  "inputType": "text",
+                  "matchStrategy": "exact_normalized",
+                  "normalizationSteps": [
+                    "trim",
+                    "collapse_spaces",
+                    "lowercase",
+                    "strip_terminal_punctuation",
+                    "normalize_unicode"
+                  ],
+                  "acceptedAnswers": [
+                    {
+                      "value": "sana",
+                      "isPrimary": true
+                    },
+                    {
+                      "value": "situ",
+                      "isPrimary": false
+                    }
+                  ]
+                }
+              ],
+              "difficulty": "medium",
+              "xpReward": 10,
+              "tags": [
+                "deixis",
+                "origin"
+              ]
+            },
+            {
+              "id": "intro-lesson-07-ex-04-item-07",
+              "order": 7,
+              "sourceText": "Di dalam lemari … ada cangkir, piring, mangkuk, séndok, dan gelas.",
+              "display": {
+                "prompt": "Di dalam lemari ___ ada cangkir, piring, mangkuk, séndok, dan gelas.",
+                "segments": [
+                  {
+                    "type": "text",
+                    "text": "Di dalam lemari "
+                  },
+                  {
+                    "type": "gap",
+                    "slotId": "gap-1",
+                    "placeholder": "ответ",
+                    "width": 6
+                  },
+                  {
+                    "type": "text",
+                    "text": " ada cangkir, piring, mangkuk, séndok, dan gelas."
+                  }
+                ],
+                "translationHint": "здесь, в этом шкафу"
+              },
+              "responseSlots": [
+                {
+                  "slotId": "gap-1",
+                  "label": "Пропуск 1",
+                  "inputType": "text",
+                  "matchStrategy": "exact_normalized",
+                  "normalizationSteps": [
+                    "trim",
+                    "collapse_spaces",
+                    "lowercase",
+                    "strip_terminal_punctuation",
+                    "normalize_unicode"
+                  ],
+                  "acceptedAnswers": [
+                    {
+                      "value": "sini",
+                      "isPrimary": true
+                    }
+                  ]
+                }
+              ],
+              "difficulty": "medium",
+              "xpReward": 10,
+              "tags": [
+                "deixis",
+                "postnominal"
+              ]
+            },
+            {
+              "id": "intro-lesson-07-ex-04-item-08",
+              "order": 8,
+              "sourceText": "Dia tinggal di rumah … di belakang rumahmu.",
+              "display": {
+                "prompt": "Dia tinggal di rumah ___ di belakang rumahmu.",
+                "segments": [
+                  {
+                    "type": "text",
+                    "text": "Dia tinggal di rumah "
+                  },
+                  {
+                    "type": "gap",
+                    "slotId": "gap-1",
+                    "placeholder": "ответ",
+                    "width": 6
+                  },
+                  {
+                    "type": "text",
+                    "text": " di belakang rumahmu."
+                  }
+                ],
+                "translationHint": "там, рядом с твоим домом"
+              },
+              "responseSlots": [
+                {
+                  "slotId": "gap-1",
+                  "label": "Пропуск 1",
+                  "inputType": "text",
+                  "matchStrategy": "exact_normalized",
+                  "normalizationSteps": [
+                    "trim",
+                    "collapse_spaces",
+                    "lowercase",
+                    "strip_terminal_punctuation",
+                    "normalize_unicode"
+                  ],
+                  "acceptedAnswers": [
+                    {
+                      "value": "situ",
+                      "isPrimary": true
+                    },
+                    {
+                      "value": "sana",
+                      "isPrimary": false
+                    }
+                  ]
+                }
+              ],
+              "difficulty": "hard",
+              "xpReward": 12,
+              "hints": [
+                "Контекст привязан к дому собеседника, поэтому допустим ответ с 'situ'."
+              ],
+              "tags": [
+                "deixis",
+                "listener_anchor"
+              ]
+            },
+            {
+              "id": "intro-lesson-07-ex-04-item-09",
+              "order": 9,
+              "sourceText": "Meréka tinggal di rumah ….",
+              "display": {
+                "prompt": "Meréka tinggal di rumah ___.",
+                "segments": [
+                  {
+                    "type": "text",
+                    "text": "Meréka tinggal di rumah "
+                  },
+                  {
+                    "type": "gap",
+                    "slotId": "gap-1",
+                    "placeholder": "ответ",
+                    "width": 6
+                  },
+                  {
+                    "type": "text",
+                    "text": "."
+                  }
+                ],
+                "translationHint": "там"
+              },
+              "responseSlots": [
+                {
+                  "slotId": "gap-1",
+                  "label": "Пропуск 1",
+                  "inputType": "text",
+                  "matchStrategy": "exact_normalized",
+                  "normalizationSteps": [
+                    "trim",
+                    "collapse_spaces",
+                    "lowercase",
+                    "strip_terminal_punctuation",
+                    "normalize_unicode"
+                  ],
+                  "acceptedAnswers": [
+                    {
+                      "value": "sana",
+                      "isPrimary": true
+                    }
+                  ]
+                }
+              ],
+              "difficulty": "easy",
+              "xpReward": 8,
+              "tags": [
+                "deixis",
+                "postnominal"
+              ]
+            },
+            {
+              "id": "intro-lesson-07-ex-04-item-10",
+              "order": 10,
+              "sourceText": "Kerbau ini di padang ….",
+              "display": {
+                "prompt": "Kerbau ini di padang ___.",
+                "segments": [
+                  {
+                    "type": "text",
+                    "text": "Kerbau ini di padang "
+                  },
+                  {
+                    "type": "gap",
+                    "slotId": "gap-1",
+                    "placeholder": "ответ",
+                    "width": 6
+                  },
+                  {
+                    "type": "text",
+                    "text": "."
+                  }
+                ],
+                "translationHint": "здесь"
+              },
+              "responseSlots": [
+                {
+                  "slotId": "gap-1",
+                  "label": "Пропуск 1",
+                  "inputType": "text",
+                  "matchStrategy": "exact_normalized",
+                  "normalizationSteps": [
+                    "trim",
+                    "collapse_spaces",
+                    "lowercase",
+                    "strip_terminal_punctuation",
+                    "normalize_unicode"
+                  ],
+                  "acceptedAnswers": [
+                    {
+                      "value": "sini",
+                      "isPrimary": true
+                    }
+                  ]
+                }
+              ],
+              "difficulty": "easy",
+              "xpReward": 8,
+              "tags": [
+                "deixis",
+                "postnominal"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "intro-lesson-07-ex-05",
+          "order": 5,
+          "sourceNumber": "5",
+          "title": "Di mana, ke mana, dari mana",
+          "instructions": "Вставьте вместо точек предлоги di, ke, dari или их сочетания с вопросительным словом mana.",
+          "exerciseType": "fill_in_blank",
+          "interactionMode": "single_item",
+          "answerMode": "normalized",
+          "skillTags": [
+            "mana",
+            "question_patterns",
+            "prepositions"
+          ],
+          "ui": {
+            "showOneItemAtATime": true,
+            "shuffleItems": false,
+            "revealCorrectAnswer": true,
+            "allowHints": true
+          },
+          "sourcePages": {
+            "start": 63,
+            "end": 64
+          },
+          "items": [
+            {
+              "id": "intro-lesson-07-ex-05-item-01",
+              "order": 1,
+              "sourceText": "… orang itu datang?",
+              "display": {
+                "prompt": "___ orang itu datang?",
+                "segments": [
+                  {
+                    "type": "gap",
+                    "slotId": "gap-1",
+                    "placeholder": "ответ",
+                    "width": 11
+                  },
+                  {
+                    "type": "text",
+                    "text": " orang itu datang?"
+                  }
+                ]
+              },
+              "responseSlots": [
+                {
+                  "slotId": "gap-1",
+                  "label": "Пропуск 1",
+                  "inputType": "text",
+                  "matchStrategy": "exact_normalized",
+                  "normalizationSteps": [
+                    "trim",
+                    "collapse_spaces",
+                    "lowercase",
+                    "strip_terminal_punctuation",
+                    "normalize_unicode"
+                  ],
+                  "acceptedAnswers": [
+                    {
+                      "value": "dari mana",
+                      "isPrimary": true
+                    }
+                  ]
+                }
+              ],
+              "difficulty": "medium",
+              "xpReward": 10,
+              "tags": [
+                "mana",
+                "origin_question"
+              ]
+            },
+            {
+              "id": "intro-lesson-07-ex-05-item-02",
+              "order": 2,
+              "sourceText": "Orang itu datang … kota Bogor.",
+              "display": {
+                "prompt": "Orang itu datang ___ kota Bogor.",
+                "segments": [
+                  {
+                    "type": "text",
+                    "text": "Orang itu datang "
+                  },
+                  {
+                    "type": "gap",
+                    "slotId": "gap-1",
+                    "placeholder": "ответ",
+                    "width": 6
+                  },
+                  {
+                    "type": "text",
+                    "text": " kota Bogor."
+                  }
+                ]
+              },
+              "responseSlots": [
+                {
+                  "slotId": "gap-1",
+                  "label": "Пропуск 1",
+                  "inputType": "text",
+                  "matchStrategy": "exact_normalized",
+                  "normalizationSteps": [
+                    "trim",
+                    "collapse_spaces",
+                    "lowercase",
+                    "strip_terminal_punctuation",
+                    "normalize_unicode"
+                  ],
+                  "acceptedAnswers": [
+                    {
+                      "value": "dari",
+                      "isPrimary": true
+                    }
+                  ]
+                }
+              ],
+              "difficulty": "easy",
+              "xpReward": 8,
+              "tags": [
+                "preposition",
+                "origin"
+              ]
+            },
+            {
+              "id": "intro-lesson-07-ex-05-item-03",
+              "order": 3,
+              "sourceText": "… pergi ayahmu?",
+              "display": {
+                "prompt": "___ pergi ayahmu?",
+                "segments": [
+                  {
+                    "type": "gap",
+                    "slotId": "gap-1",
+                    "placeholder": "ответ",
+                    "width": 9
+                  },
+                  {
+                    "type": "text",
+                    "text": " pergi ayahmu?"
+                  }
+                ]
+              },
+              "responseSlots": [
+                {
+                  "slotId": "gap-1",
+                  "label": "Пропуск 1",
+                  "inputType": "text",
+                  "matchStrategy": "exact_normalized",
+                  "normalizationSteps": [
+                    "trim",
+                    "collapse_spaces",
+                    "lowercase",
+                    "strip_terminal_punctuation",
+                    "normalize_unicode"
+                  ],
+                  "acceptedAnswers": [
+                    {
+                      "value": "ke mana",
+                      "isPrimary": true
+                    }
+                  ]
+                }
+              ],
+              "difficulty": "medium",
+              "xpReward": 10,
+              "tags": [
+                "mana",
+                "direction_question"
+              ]
+            },
+            {
+              "id": "intro-lesson-07-ex-05-item-04",
+              "order": 4,
+              "sourceText": "Ayahku pergi … Jepang.",
+              "display": {
+                "prompt": "Ayahku pergi ___ Jepang.",
+                "segments": [
+                  {
+                    "type": "text",
+                    "text": "Ayahku pergi "
+                  },
+                  {
+                    "type": "gap",
+                    "slotId": "gap-1",
+                    "placeholder": "ответ",
+                    "width": 6
+                  },
+                  {
+                    "type": "text",
+                    "text": " Jepang."
+                  }
+                ]
+              },
+              "responseSlots": [
+                {
+                  "slotId": "gap-1",
+                  "label": "Пропуск 1",
+                  "inputType": "text",
+                  "matchStrategy": "exact_normalized",
+                  "normalizationSteps": [
+                    "trim",
+                    "collapse_spaces",
+                    "lowercase",
+                    "strip_terminal_punctuation",
+                    "normalize_unicode"
+                  ],
+                  "acceptedAnswers": [
+                    {
+                      "value": "ke",
+                      "isPrimary": true
+                    }
+                  ]
+                }
+              ],
+              "difficulty": "easy",
+              "xpReward": 8,
+              "tags": [
+                "preposition",
+                "direction"
+              ]
+            },
+            {
+              "id": "intro-lesson-07-ex-05-item-05",
+              "order": 5,
+              "sourceText": "… kakék dan nénék?",
+              "display": {
+                "prompt": "___ kakék dan nénék?",
+                "segments": [
+                  {
+                    "type": "gap",
+                    "slotId": "gap-1",
+                    "placeholder": "ответ",
+                    "width": 9
+                  },
+                  {
+                    "type": "text",
+                    "text": " kakék dan nénék?"
+                  }
+                ]
+              },
+              "responseSlots": [
+                {
+                  "slotId": "gap-1",
+                  "label": "Пропуск 1",
+                  "inputType": "text",
+                  "matchStrategy": "exact_normalized",
+                  "normalizationSteps": [
+                    "trim",
+                    "collapse_spaces",
+                    "lowercase",
+                    "strip_terminal_punctuation",
+                    "normalize_unicode"
+                  ],
+                  "acceptedAnswers": [
+                    {
+                      "value": "di mana",
+                      "isPrimary": true
+                    }
+                  ]
+                }
+              ],
+              "difficulty": "medium",
+              "xpReward": 10,
+              "tags": [
+                "mana",
+                "location_question"
+              ]
+            },
+            {
+              "id": "intro-lesson-07-ex-05-item-06",
+              "order": 6,
+              "sourceText": "… kamu tinggal?",
+              "display": {
+                "prompt": "___ kamu tinggal?",
+                "segments": [
+                  {
+                    "type": "gap",
+                    "slotId": "gap-1",
+                    "placeholder": "ответ",
+                    "width": 9
+                  },
+                  {
+                    "type": "text",
+                    "text": " kamu tinggal?"
+                  }
+                ]
+              },
+              "responseSlots": [
+                {
+                  "slotId": "gap-1",
+                  "label": "Пропуск 1",
+                  "inputType": "text",
+                  "matchStrategy": "exact_normalized",
+                  "normalizationSteps": [
+                    "trim",
+                    "collapse_spaces",
+                    "lowercase",
+                    "strip_terminal_punctuation",
+                    "normalize_unicode"
+                  ],
+                  "acceptedAnswers": [
+                    {
+                      "value": "di mana",
+                      "isPrimary": true
+                    }
+                  ]
+                }
+              ],
+              "difficulty": "medium",
+              "xpReward": 10,
+              "tags": [
+                "mana",
+                "location_question"
+              ]
+            },
+            {
+              "id": "intro-lesson-07-ex-05-item-07",
+              "order": 7,
+              "sourceText": "… kakak dan adik pergi?",
+              "display": {
+                "prompt": "___ kakak dan adik pergi?",
+                "segments": [
+                  {
+                    "type": "gap",
+                    "slotId": "gap-1",
+                    "placeholder": "ответ",
+                    "width": 9
+                  },
+                  {
+                    "type": "text",
+                    "text": " kakak dan adik pergi?"
+                  }
+                ]
+              },
+              "responseSlots": [
+                {
+                  "slotId": "gap-1",
+                  "label": "Пропуск 1",
+                  "inputType": "text",
+                  "matchStrategy": "exact_normalized",
+                  "normalizationSteps": [
+                    "trim",
+                    "collapse_spaces",
+                    "lowercase",
+                    "strip_terminal_punctuation",
+                    "normalize_unicode"
+                  ],
+                  "acceptedAnswers": [
+                    {
+                      "value": "ke mana",
+                      "isPrimary": true
+                    }
+                  ]
+                }
+              ],
+              "difficulty": "medium",
+              "xpReward": 10,
+              "tags": [
+                "mana",
+                "direction_question"
+              ]
+            },
+            {
+              "id": "intro-lesson-07-ex-05-item-08",
+              "order": 8,
+              "sourceText": "… ada padang luas?",
+              "display": {
+                "prompt": "___ ada padang luas?",
+                "segments": [
+                  {
+                    "type": "gap",
+                    "slotId": "gap-1",
+                    "placeholder": "ответ",
+                    "width": 9
+                  },
+                  {
+                    "type": "text",
+                    "text": " ada padang luas?"
+                  }
+                ]
+              },
+              "responseSlots": [
+                {
+                  "slotId": "gap-1",
+                  "label": "Пропуск 1",
+                  "inputType": "text",
+                  "matchStrategy": "exact_normalized",
+                  "normalizationSteps": [
+                    "trim",
+                    "collapse_spaces",
+                    "lowercase",
+                    "strip_terminal_punctuation",
+                    "normalize_unicode"
+                  ],
+                  "acceptedAnswers": [
+                    {
+                      "value": "di mana",
+                      "isPrimary": true
+                    }
+                  ]
+                }
+              ],
+              "difficulty": "medium",
+              "xpReward": 10,
+              "tags": [
+                "mana",
+                "location_question"
+              ]
+            },
+            {
+              "id": "intro-lesson-07-ex-05-item-09",
+              "order": 9,
+              "sourceText": "… ada gubuk?",
+              "display": {
+                "prompt": "___ ada gubuk?",
+                "segments": [
+                  {
+                    "type": "gap",
+                    "slotId": "gap-1",
+                    "placeholder": "ответ",
+                    "width": 9
+                  },
+                  {
+                    "type": "text",
+                    "text": " ada gubuk?"
+                  }
+                ]
+              },
+              "responseSlots": [
+                {
+                  "slotId": "gap-1",
+                  "label": "Пропуск 1",
+                  "inputType": "text",
+                  "matchStrategy": "exact_normalized",
+                  "normalizationSteps": [
+                    "trim",
+                    "collapse_spaces",
+                    "lowercase",
+                    "strip_terminal_punctuation",
+                    "normalize_unicode"
+                  ],
+                  "acceptedAnswers": [
+                    {
+                      "value": "di mana",
+                      "isPrimary": true
+                    }
+                  ]
+                }
+              ],
+              "difficulty": "medium",
+              "xpReward": 10,
+              "tags": [
+                "mana",
+                "location_question"
+              ]
+            },
+            {
+              "id": "intro-lesson-07-ex-05-item-10",
+              "order": 10,
+              "sourceText": "… Anda pulang?",
+              "display": {
+                "prompt": "___ Anda pulang?",
+                "segments": [
+                  {
+                    "type": "gap",
+                    "slotId": "gap-1",
+                    "placeholder": "ответ",
+                    "width": 11
+                  },
+                  {
+                    "type": "text",
+                    "text": " Anda pulang?"
+                  }
+                ]
+              },
+              "responseSlots": [
+                {
+                  "slotId": "gap-1",
+                  "label": "Пропуск 1",
+                  "inputType": "text",
+                  "matchStrategy": "exact_normalized",
+                  "normalizationSteps": [
+                    "trim",
+                    "collapse_spaces",
+                    "lowercase",
+                    "strip_terminal_punctuation",
+                    "normalize_unicode"
+                  ],
+                  "acceptedAnswers": [
+                    {
+                      "value": "dari mana",
+                      "isPrimary": true
+                    }
+                  ]
+                }
+              ],
+              "difficulty": "medium",
+              "xpReward": 10,
+              "tags": [
+                "mana",
+                "origin_question"
+              ]
+            },
+            {
+              "id": "intro-lesson-07-ex-05-item-11",
+              "order": 11,
+              "sourceText": "… monyét itu ada?",
+              "display": {
+                "prompt": "___ monyét itu ada?",
+                "segments": [
+                  {
+                    "type": "gap",
+                    "slotId": "gap-1",
+                    "placeholder": "ответ",
+                    "width": 9
+                  },
+                  {
+                    "type": "text",
+                    "text": " monyét itu ada?"
+                  }
+                ]
+              },
+              "responseSlots": [
+                {
+                  "slotId": "gap-1",
+                  "label": "Пропуск 1",
+                  "inputType": "text",
+                  "matchStrategy": "exact_normalized",
+                  "normalizationSteps": [
+                    "trim",
+                    "collapse_spaces",
+                    "lowercase",
+                    "strip_terminal_punctuation",
+                    "normalize_unicode"
+                  ],
+                  "acceptedAnswers": [
+                    {
+                      "value": "di mana",
+                      "isPrimary": true
+                    }
+                  ]
+                }
+              ],
+              "difficulty": "medium",
+              "xpReward": 10,
+              "tags": [
+                "mana",
+                "location_question"
+              ]
+            },
+            {
+              "id": "intro-lesson-07-ex-05-item-12",
+              "order": 12,
+              "sourceText": "… ada ikan?",
+              "display": {
+                "prompt": "___ ada ikan?",
+                "segments": [
+                  {
+                    "type": "gap",
+                    "slotId": "gap-1",
+                    "placeholder": "ответ",
+                    "width": 9
+                  },
+                  {
+                    "type": "text",
+                    "text": " ada ikan?"
+                  }
+                ]
+              },
+              "responseSlots": [
+                {
+                  "slotId": "gap-1",
+                  "label": "Пропуск 1",
+                  "inputType": "text",
+                  "matchStrategy": "exact_normalized",
+                  "normalizationSteps": [
+                    "trim",
+                    "collapse_spaces",
+                    "lowercase",
+                    "strip_terminal_punctuation",
+                    "normalize_unicode"
+                  ],
+                  "acceptedAnswers": [
+                    {
+                      "value": "di mana",
+                      "isPrimary": true
+                    }
+                  ]
+                }
+              ],
+              "difficulty": "medium",
+              "xpReward": 10,
+              "tags": [
+                "mana",
+                "location_question"
+              ]
+            },
+            {
+              "id": "intro-lesson-07-ex-05-item-13",
+              "order": 13,
+              "sourceText": "Ikan-ikan ada … sungai dan danau.",
+              "display": {
+                "prompt": "Ikan-ikan ada ___ sungai dan danau.",
+                "segments": [
+                  {
+                    "type": "text",
+                    "text": "Ikan-ikan ada "
+                  },
+                  {
+                    "type": "gap",
+                    "slotId": "gap-1",
+                    "placeholder": "ответ",
+                    "width": 6
+                  },
+                  {
+                    "type": "text",
+                    "text": " sungai dan danau."
+                  }
+                ]
+              },
+              "responseSlots": [
+                {
+                  "slotId": "gap-1",
+                  "label": "Пропуск 1",
+                  "inputType": "text",
+                  "matchStrategy": "exact_normalized",
+                  "normalizationSteps": [
+                    "trim",
+                    "collapse_spaces",
+                    "lowercase",
+                    "strip_terminal_punctuation",
+                    "normalize_unicode"
+                  ],
+                  "acceptedAnswers": [
+                    {
+                      "value": "di",
+                      "isPrimary": true
+                    }
+                  ]
+                }
+              ],
+              "difficulty": "easy",
+              "xpReward": 8,
+              "tags": [
+                "preposition",
+                "basic_location"
+              ]
+            },
+            {
+              "id": "intro-lesson-07-ex-05-item-14",
+              "order": 14,
+              "sourceText": "… nénék dan kakék minum téh dan kopi?",
+              "display": {
+                "prompt": "___ nénék dan kakék minum téh dan kopi?",
+                "segments": [
+                  {
+                    "type": "gap",
+                    "slotId": "gap-1",
+                    "placeholder": "ответ",
+                    "width": 9
+                  },
+                  {
+                    "type": "text",
+                    "text": " nénék dan kakék minum téh dan kopi?"
+                  }
+                ]
+              },
+              "responseSlots": [
+                {
+                  "slotId": "gap-1",
+                  "label": "Пропуск 1",
+                  "inputType": "text",
+                  "matchStrategy": "exact_normalized",
+                  "normalizationSteps": [
+                    "trim",
+                    "collapse_spaces",
+                    "lowercase",
+                    "strip_terminal_punctuation",
+                    "normalize_unicode"
+                  ],
+                  "acceptedAnswers": [
+                    {
+                      "value": "di mana",
+                      "isPrimary": true
+                    }
+                  ]
+                }
+              ],
+              "difficulty": "medium",
+              "xpReward": 10,
+              "tags": [
+                "mana",
+                "location_question"
+              ]
+            },
+            {
+              "id": "intro-lesson-07-ex-05-item-15",
+              "order": 15,
+              "sourceText": "… pohon-pohon itu ada?",
+              "display": {
+                "prompt": "___ pohon-pohon itu ada?",
+                "segments": [
+                  {
+                    "type": "gap",
+                    "slotId": "gap-1",
+                    "placeholder": "ответ",
+                    "width": 9
+                  },
+                  {
+                    "type": "text",
+                    "text": " pohon-pohon itu ada?"
+                  }
+                ]
+              },
+              "responseSlots": [
+                {
+                  "slotId": "gap-1",
+                  "label": "Пропуск 1",
+                  "inputType": "text",
+                  "matchStrategy": "exact_normalized",
+                  "normalizationSteps": [
+                    "trim",
+                    "collapse_spaces",
+                    "lowercase",
+                    "strip_terminal_punctuation",
+                    "normalize_unicode"
+                  ],
+                  "acceptedAnswers": [
+                    {
+                      "value": "di mana",
+                      "isPrimary": true
+                    }
+                  ]
+                }
+              ],
+              "difficulty": "medium",
+              "xpReward": 10,
+              "tags": [
+                "mana",
+                "location_question"
+              ]
+            },
+            {
+              "id": "intro-lesson-07-ex-05-item-16",
+              "order": 16,
+              "sourceText": "Pohon-pohon itu ada … antara sungai dan hutan.",
+              "display": {
+                "prompt": "Pohon-pohon itu ada ___ antara sungai dan hutan.",
+                "segments": [
+                  {
+                    "type": "text",
+                    "text": "Pohon-pohon itu ada "
+                  },
+                  {
+                    "type": "gap",
+                    "slotId": "gap-1",
+                    "placeholder": "ответ",
+                    "width": 6
+                  },
+                  {
+                    "type": "text",
+                    "text": " antara sungai dan hutan."
+                  }
+                ]
+              },
+              "responseSlots": [
+                {
+                  "slotId": "gap-1",
+                  "label": "Пропуск 1",
+                  "inputType": "text",
+                  "matchStrategy": "exact_normalized",
+                  "normalizationSteps": [
+                    "trim",
+                    "collapse_spaces",
+                    "lowercase",
+                    "strip_terminal_punctuation",
+                    "normalize_unicode"
+                  ],
+                  "acceptedAnswers": [
+                    {
+                      "value": "di",
+                      "isPrimary": true
+                    }
+                  ]
+                }
+              ],
+              "difficulty": "easy",
+              "xpReward": 8,
+              "tags": [
+                "preposition",
+                "between"
+              ]
+            },
+            {
+              "id": "intro-lesson-07-ex-05-item-17",
+              "order": 17,
+              "sourceText": "… gordén ungu ada?",
+              "display": {
+                "prompt": "___ gordén ungu ada?",
+                "segments": [
+                  {
+                    "type": "gap",
+                    "slotId": "gap-1",
+                    "placeholder": "ответ",
+                    "width": 9
+                  },
+                  {
+                    "type": "text",
+                    "text": " gordén ungu ada?"
+                  }
+                ]
+              },
+              "responseSlots": [
+                {
+                  "slotId": "gap-1",
+                  "label": "Пропуск 1",
+                  "inputType": "text",
+                  "matchStrategy": "exact_normalized",
+                  "normalizationSteps": [
+                    "trim",
+                    "collapse_spaces",
+                    "lowercase",
+                    "strip_terminal_punctuation",
+                    "normalize_unicode"
+                  ],
+                  "acceptedAnswers": [
+                    {
+                      "value": "di mana",
+                      "isPrimary": true
+                    }
+                  ]
+                }
+              ],
+              "difficulty": "medium",
+              "xpReward": 10,
+              "tags": [
+                "mana",
+                "location_question"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "achievementCatalog": [
+    {
+      "id": "intro-lesson-07-first-correct",
+      "name": "Первый шаг",
+      "description": "Дайте первый правильный ответ в уроке 7.",
+      "trigger": {
+        "metric": "correct_answers_total",
+        "operator": ">=",
+        "target": 1,
+        "scope": "global"
+      }
+    },
+    {
+      "id": "intro-lesson-07-streak-10",
+      "name": "Десять подряд",
+      "description": "Дайте десять правильных ответов подряд в выбранном пакете.",
+      "trigger": {
+        "metric": "correct_streak",
+        "operator": ">=",
+        "target": 10,
+        "scope": "global"
+      }
+    },
+    {
+      "id": "intro-lesson-07-finish",
+      "name": "Урок 7 завершён",
+      "description": "Пройдите все интерактивные упражнения в нормализованной версии урока 7.",
+      "trigger": {
+        "metric": "lesson_completed",
+        "operator": "==",
+        "target": 1,
+        "scope": "lesson",
+        "scopeRefId": "intro-lesson-07"
+      }
+    }
+  ]
+}

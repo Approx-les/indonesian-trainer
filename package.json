@@ -1,0 +1,15 @@
+{
+  "name": "indonesian-trainer",
+  "private": true,
+  "version": "0.1.0",
+  "description": "Mobile-first Indonesian trainer based on the Demidyuk textbook.",
+  "scripts": {
+    "dev": "serve site --listen 3000 --single",
+    "start": "serve site --listen 3000 --single",
+    "preview": "serve site --listen 4173 --single",
+    "check": "node --check site/app.js"
+  },
+  "devDependencies": {
+    "serve": "14.2.4"
+  }
+}

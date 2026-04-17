@@ -1,0 +1,427 @@
+{
+  "schemaVersion": "1.0.0",
+  "contentPackId": "demidyuk-2013-starter",
+  "locale": {
+    "baseLanguage": "id",
+    "explanationLanguage": "ru"
+  },
+  "book": {
+    "id": "demidyuk-2013",
+    "title": "Учебник индонезийского языка. Начальный курс",
+    "authors": [
+      "Людмила Демидюк",
+      "Ахмад Суджаи",
+      "Дженни М. Т. Харджатно"
+    ],
+    "publisher": "Академический учебно-научный центр РА Н-МГУ",
+    "year": 2013,
+    "sourcePdfPath": "C:/Личное/Разобрать с рабочего ноутбука/Личное/Учёба/Индонезийский/Учебник индонезийского языка. Демидюк/demidiuk_l_sudzhai_a_khardzhatno_dmt_uchebnik_indoneziiskogo.pdf",
+    "audioRootPath": "C:/Личное/Разобрать с рабочего ноутбука/Личное/Учёба/Индонезийский/Учебник индонезийского языка. Демидюк/INDONES_Demidyuk_mp3-128"
+  },
+  "importMetadata": {
+    "sourcePdfPath": "C:/Личное/Разобрать с рабочего ноутбука/Личное/Учёба/Индонезийский/Учебник индонезийского языка. Демидюк/demidiuk_l_sudzhai_a_khardzhatno_dmt_uchebnik_indoneziiskogo.pdf",
+    "extractorVersion": "manual-sample-1",
+    "reviewStatus": "sample_only",
+    "extractedAt": "2026-04-17T14:10:00Z"
+  },
+  "achievementCatalog": [
+    {
+      "id": "first-correct",
+      "name": "Первый правильный ответ",
+      "description": "Дайте один правильный ответ.",
+      "trigger": {
+        "metric": "correct_answers_total",
+        "operator": ">=",
+        "target": 1,
+        "scope": "global"
+      }
+    },
+    {
+      "id": "streak-5",
+      "name": "Пять подряд",
+      "description": "Дайте пять правильных ответов подряд.",
+      "trigger": {
+        "metric": "correct_streak",
+        "operator": ">=",
+        "target": 5,
+        "scope": "global"
+      }
+    },
+    {
+      "id": "lesson-07-finished",
+      "name": "Предлоги освоены",
+      "description": "Завершите демонстрационный набор по предлогам.",
+      "trigger": {
+        "metric": "exercise_set_completed",
+        "operator": "==",
+        "target": 1,
+        "scope": "exercise_set",
+        "scopeRefId": "lesson-07-ex-03"
+      }
+    }
+  ],
+  "lessons": [
+    {
+      "id": "lesson-07",
+      "order": 7,
+      "title": "Урок 7. Предлоги места и направления",
+      "lessonType": "phonetic",
+      "sourcePages": {
+        "start": 63,
+        "end": 63
+      },
+      "grammarTopics": [
+        "di",
+        "ke",
+        "dari",
+        "pada",
+        "di atas",
+        "di dalam"
+      ],
+      "vocabularyTopics": [
+        "дом",
+        "мебель",
+        "школа"
+      ],
+      "exerciseSets": [
+        {
+          "id": "lesson-07-ex-03",
+          "order": 3,
+          "sourceNumber": "3",
+          "title": "Вставьте предлоги",
+          "instructions": "Вставьте вместо точек предлоги di, ke, dari, pada и предложные сочетания.",
+          "exerciseType": "fill_in_blank",
+          "interactionMode": "single_item",
+          "answerMode": "normalized",
+          "skillTags": [
+            "prepositions",
+            "location",
+            "direction"
+          ],
+          "ui": {
+            "showOneItemAtATime": true,
+            "shuffleItems": false,
+            "revealCorrectAnswer": true,
+            "allowHints": true
+          },
+          "sourcePages": {
+            "start": 63,
+            "end": 63
+          },
+          "items": [
+            {
+              "id": "lesson-07-ex-03-item-01",
+              "order": 1,
+              "sourceText": "… meja ada gelas, mangkuk, cangkir, sendok dan piring.",
+              "display": {
+                "prompt": "___ meja ada gelas, mangkuk, cangkir, sendok dan piring.",
+                "translationHint": "Где находятся предметы относительно стола?",
+                "segments": [
+                  {
+                    "type": "gap",
+                    "slotId": "gap-1",
+                    "placeholder": "предлог"
+                  },
+                  {
+                    "type": "text",
+                    "text": " meja ada gelas, mangkuk, cangkir, sendok dan piring."
+                  }
+                ]
+              },
+              "responseSlots": [
+                {
+                  "slotId": "gap-1",
+                  "label": "Предлог",
+                  "inputType": "text",
+                  "matchStrategy": "exact_normalized",
+                  "normalizationSteps": [
+                    "trim",
+                    "collapse_spaces",
+                    "lowercase",
+                    "normalize_unicode"
+                  ],
+                  "acceptedAnswers": [
+                    {
+                      "value": "di atas",
+                      "isPrimary": true
+                    }
+                  ]
+                }
+              ],
+              "hints": [
+                "Предметы находятся на поверхности.",
+                "Ответ состоит из двух слов."
+              ],
+              "explanation": "Для положения на поверхности используется сочетание 'di atas'.",
+              "difficulty": "easy",
+              "xpReward": 10,
+              "tags": [
+                "surface_location"
+              ]
+            },
+            {
+              "id": "lesson-07-ex-03-item-02",
+              "order": 2,
+              "sourceText": "Buku-buku, majalah-majalah, kamus-kamus, dan kertas ada … lemari.",
+              "display": {
+                "prompt": "Buku-buku, majalah-majalah, kamus-kamus, dan kertas ada ___ lemari.",
+                "translationHint": "Где находятся книги и журналы относительно шкафа?",
+                "segments": [
+                  {
+                    "type": "text",
+                    "text": "Buku-buku, majalah-majalah, kamus-kamus, dan kertas ada "
+                  },
+                  {
+                    "type": "gap",
+                    "slotId": "gap-1",
+                    "placeholder": "предлог"
+                  },
+                  {
+                    "type": "text",
+                    "text": " lemari."
+                  }
+                ]
+              },
+              "responseSlots": [
+                {
+                  "slotId": "gap-1",
+                  "label": "Предлог",
+                  "inputType": "text",
+                  "matchStrategy": "exact_normalized",
+                  "normalizationSteps": [
+                    "trim",
+                    "collapse_spaces",
+                    "lowercase",
+                    "normalize_unicode"
+                  ],
+                  "acceptedAnswers": [
+                    {
+                      "value": "di dalam",
+                      "isPrimary": true
+                    }
+                  ]
+                }
+              ],
+              "hints": [
+                "Речь идет о том, что лежит внутри.",
+                "Ответ состоит из двух слов."
+              ],
+              "explanation": "Для нахождения внутри используется 'di dalam'.",
+              "difficulty": "easy",
+              "xpReward": 10,
+              "tags": [
+                "inside_location"
+              ]
+            },
+            {
+              "id": "lesson-07-ex-03-item-03",
+              "order": 3,
+              "sourceText": "Aku pergi … rumah.",
+              "display": {
+                "prompt": "Aku pergi ___ rumah.",
+                "translationHint": "Куда я иду?",
+                "segments": [
+                  {
+                    "type": "text",
+                    "text": "Aku pergi "
+                  },
+                  {
+                    "type": "gap",
+                    "slotId": "gap-1",
+                    "placeholder": "предлог"
+                  },
+                  {
+                    "type": "text",
+                    "text": " rumah."
+                  }
+                ]
+              },
+              "responseSlots": [
+                {
+                  "slotId": "gap-1",
+                  "label": "Предлог",
+                  "inputType": "text",
+                  "matchStrategy": "exact_normalized",
+                  "normalizationSteps": [
+                    "trim",
+                    "collapse_spaces",
+                    "lowercase"
+                  ],
+                  "acceptedAnswers": [
+                    {
+                      "value": "ke",
+                      "isPrimary": true
+                    }
+                  ]
+                }
+              ],
+              "hints": [
+                "Движение направлено к дому."
+              ],
+              "explanation": "Предлог 'ke' показывает направление движения.",
+              "difficulty": "easy",
+              "xpReward": 8,
+              "tags": [
+                "direction"
+              ]
+            },
+            {
+              "id": "lesson-07-ex-03-item-04",
+              "order": 4,
+              "sourceText": "Murid-murid pulang … sekolah.",
+              "display": {
+                "prompt": "Murid-murid pulang ___ sekolah.",
+                "translationHint": "Откуда ученики возвращаются домой?",
+                "segments": [
+                  {
+                    "type": "text",
+                    "text": "Murid-murid pulang "
+                  },
+                  {
+                    "type": "gap",
+                    "slotId": "gap-1",
+                    "placeholder": "предлог"
+                  },
+                  {
+                    "type": "text",
+                    "text": " sekolah."
+                  }
+                ]
+              },
+              "responseSlots": [
+                {
+                  "slotId": "gap-1",
+                  "label": "Предлог",
+                  "inputType": "text",
+                  "matchStrategy": "exact_normalized",
+                  "normalizationSteps": [
+                    "trim",
+                    "collapse_spaces",
+                    "lowercase"
+                  ],
+                  "acceptedAnswers": [
+                    {
+                      "value": "dari",
+                      "isPrimary": true
+                    }
+                  ]
+                }
+              ],
+              "hints": [
+                "Нужно указать исходную точку движения."
+              ],
+              "explanation": "Предлог 'dari' показывает источник или точку отправления.",
+              "difficulty": "easy",
+              "xpReward": 8,
+              "tags": [
+                "origin"
+              ]
+            },
+            {
+              "id": "lesson-07-ex-03-item-05",
+              "order": 5,
+              "sourceText": "Surat itu ada … ku.",
+              "display": {
+                "prompt": "Surat itu ada ___",
+                "translationHint": "Письмо находится у меня.",
+                "segments": [
+                  {
+                    "type": "text",
+                    "text": "Surat itu ada "
+                  },
+                  {
+                    "type": "gap",
+                    "slotId": "gap-1",
+                    "placeholder": "слитная форма"
+                  }
+                ]
+              },
+              "responseSlots": [
+                {
+                  "slotId": "gap-1",
+                  "label": "Форма с pada",
+                  "inputType": "text",
+                  "matchStrategy": "exact_normalized",
+                  "normalizationSteps": [
+                    "trim",
+                    "collapse_spaces",
+                    "lowercase"
+                  ],
+                  "acceptedAnswers": [
+                    {
+                      "value": "padaku",
+                      "isPrimary": true,
+                      "comment": "В учебнике этот тип формы вводится как энклитическая."
+                    }
+                  ]
+                }
+              ],
+              "hints": [
+                "Нужна форма со значением 'у меня'.",
+                "Пишется слитно."
+              ],
+              "explanation": "С местоимением первого лица возможна слитная форма 'padaku'.",
+              "difficulty": "medium",
+              "xpReward": 12,
+              "tags": [
+                "pronoun_enclitic"
+              ]
+            },
+            {
+              "id": "lesson-07-ex-03-item-06",
+              "order": 6,
+              "sourceText": "Kakek duduk … ruang tengah.",
+              "display": {
+                "prompt": "Kakek duduk ___ ruang tengah.",
+                "translationHint": "Где сидит дедушка?",
+                "segments": [
+                  {
+                    "type": "text",
+                    "text": "Kakek duduk "
+                  },
+                  {
+                    "type": "gap",
+                    "slotId": "gap-1",
+                    "placeholder": "предлог"
+                  },
+                  {
+                    "type": "text",
+                    "text": " ruang tengah."
+                  }
+                ]
+              },
+              "responseSlots": [
+                {
+                  "slotId": "gap-1",
+                  "label": "Предлог",
+                  "inputType": "text",
+                  "matchStrategy": "exact_normalized",
+                  "normalizationSteps": [
+                    "trim",
+                    "collapse_spaces",
+                    "lowercase"
+                  ],
+                  "acceptedAnswers": [
+                    {
+                      "value": "di",
+                      "isPrimary": true
+                    }
+                  ]
+                }
+              ],
+              "hints": [
+                "Нужно обычное указание места."
+              ],
+              "explanation": "Для простого местонахождения без уточняющего существительного используется 'di'.",
+              "difficulty": "easy",
+              "xpReward": 8,
+              "tags": [
+                "basic_location"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

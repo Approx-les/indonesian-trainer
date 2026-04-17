@@ -1,0 +1,27 @@
+{
+  "name": "Bahasa Indonesia Trainer",
+  "short_name": "Indo Trainer",
+  "description": "Интерактивный учебник по индонезийскому языку с XP, сериями и достижениями.",
+  "lang": "ru",
+  "dir": "ltr",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "background_color": "#f4efe6",
+  "theme_color": "#0d5c63",
+  "start_url": "./index.html",
+  "scope": "./",
+  "icons": [
+    {
+      "src": "./assets/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    },
+    {
+      "src": "./assets/icon-maskable.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "maskable"
+    }
+  ]
+}

@@ -1,0 +1,318 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://local.indonesian-trainer/schemas/raw-extraction.schema.json",
+  "title": "Indonesian Trainer Raw PDF Extraction",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schemaVersion",
+    "extractorVersion",
+    "source",
+    "stats",
+    "frontMatterPages",
+    "unassignedPages",
+    "lessons"
+  ],
+  "properties": {
+    "schemaVersion": {
+      "type": "string",
+      "pattern": "^1\\.0\\.\\d+$"
+    },
+    "extractorVersion": {
+      "type": "string",
+      "minLength": 1
+    },
+    "source": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "pdfPath",
+        "pageCount",
+        "extractedAt"
+      ],
+      "properties": {
+        "pdfPath": {
+          "type": "string",
+          "minLength": 1
+        },
+        "pageCount": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "extractedAt": {
+          "type": "string",
+          "format": "date-time"
+        }
+      }
+    },
+    "stats": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "lessonCount",
+        "exerciseCount",
+        "pagesAssignedToLessons",
+        "frontMatterPageCount",
+        "unassignedPageCount"
+      ],
+      "properties": {
+        "lessonCount": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "exerciseCount": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "pagesAssignedToLessons": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "frontMatterPageCount": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "unassignedPageCount": {
+          "type": "integer",
+          "minimum": 0
+        }
+      }
+    },
+    "frontMatterPages": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/pagePreview"
+      }
+    },
+    "unassignedPages": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/pagePreview"
+      }
+    },
+    "lessons": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/lesson"
+      }
+    }
+  },
+  "$defs": {
+    "idString": {
+      "type": "string",
+      "pattern": "^[a-z0-9]+(?:[-_][a-z0-9]+)*$"
+    },
+    "pageRange": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "start",
+        "end"
+      ],
+      "properties": {
+        "start": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "end": {
+          "type": "integer",
+          "minimum": 1
+        }
+      }
+    },
+    "pagePreview": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "page",
+        "preview"
+      ],
+      "properties": {
+        "page": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "preview": {
+          "type": "string"
+        }
+      }
+    },
+    "lesson": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "id",
+        "sectionId",
+        "sectionTitle",
+        "lessonNumber",
+        "sourcePages",
+        "pageNumbers",
+        "headingPreview",
+        "lessonIntroText",
+        "exerciseBlocks"
+      ],
+      "properties": {
+        "id": {
+          "$ref": "#/$defs/idString"
+        },
+        "sectionId": {
+          "type": "string",
+          "enum": [
+            "introductory_course",
+            "core_course",
+            "unknown_section"
+          ]
+        },
+        "sectionTitle": {
+          "type": "string",
+          "minLength": 1
+        },
+        "lessonNumber": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "titleGuess": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "sourcePages": {
+          "$ref": "#/$defs/pageRange"
+        },
+        "pageNumbers": {
+          "type": "array",
+          "items": {
+            "type": "integer",
+            "minimum": 1
+          }
+        },
+        "headingPreview": {
+          "type": "string"
+        },
+        "lessonIntroText": {
+          "type": "string"
+        },
+        "exerciseBlocks": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/exercise"
+          }
+        }
+      }
+    },
+    "exercise": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "id",
+        "order",
+        "sourceNumber",
+        "markerType",
+        "sourcePages",
+        "originPages",
+        "instructionGuess",
+        "exerciseTypeGuess",
+        "interactionCandidate",
+        "reviewFlags",
+        "bodyText",
+        "textPreview",
+        "fragments"
+      ],
+      "properties": {
+        "id": {
+          "$ref": "#/$defs/idString"
+        },
+        "order": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "sourceNumber": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "markerType": {
+          "type": "string",
+          "enum": [
+            "arrow",
+            "zadanie",
+            "uprazhnenie"
+          ]
+        },
+        "sourcePages": {
+          "$ref": "#/$defs/pageRange"
+        },
+        "originPages": {
+          "type": "array",
+          "items": {
+            "type": "integer",
+            "minimum": 1
+          }
+        },
+        "instructionGuess": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "exerciseTypeGuess": {
+          "type": "string",
+          "enum": [
+            "fill_in_blank",
+            "translation_ru_to_id",
+            "translation_id_to_ru",
+            "question_answer",
+            "audio_repeat",
+            "reading",
+            "prompt_building",
+            "word_formation",
+            "unknown"
+          ]
+        },
+        "interactionCandidate": {
+          "type": "string",
+          "enum": [
+            "single_item_candidate",
+            "non_interactive_candidate",
+            "manual_review_needed"
+          ]
+        },
+        "reviewFlags": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "bodyText": {
+          "type": "string"
+        },
+        "textPreview": {
+          "type": "string"
+        },
+        "fragments": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/fragment"
+          }
+        }
+      }
+    },
+    "fragment": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "page",
+        "text"
+      ],
+      "properties": {
+        "page": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "text": {
+          "type": "string"
+        }
+      }
+    }
+  }
+}

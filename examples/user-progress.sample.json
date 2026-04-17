@@ -1,0 +1,194 @@
+{
+  "schemaVersion": "1.0.0",
+  "contentPackId": "demidyuk-2013-starter",
+  "userProfile": {
+    "userId": "local-user",
+    "displayName": "Default User",
+    "startedAt": "2026-04-17T14:20:00Z"
+  },
+  "stats": {
+    "answersSubmitted": 6,
+    "answersCorrect": 5,
+    "accuracy": 0.8333,
+    "xp": 48,
+    "currentStreak": 2,
+    "bestStreak": 3
+  },
+  "lessonProgress": [
+    {
+      "lessonId": "lesson-07",
+      "status": "in_progress",
+      "startedAt": "2026-04-17T14:20:00Z",
+      "accuracy": 0.8333,
+      "xpEarned": 48,
+      "masteredItemCount": 4
+    }
+  ],
+  "itemProgress": [
+    {
+      "itemId": "lesson-07-ex-03-item-01",
+      "lessonId": "lesson-07",
+      "exerciseSetId": "lesson-07-ex-03",
+      "attempts": 2,
+      "correctAttempts": 1,
+      "masteryScore": 0.7,
+      "lastSubmittedAnswer": {
+        "gap-1": "di atas"
+      },
+      "lastSubmittedAt": "2026-04-17T14:22:30Z",
+      "lastResult": "correct"
+    },
+    {
+      "itemId": "lesson-07-ex-03-item-02",
+      "lessonId": "lesson-07",
+      "exerciseSetId": "lesson-07-ex-03",
+      "attempts": 1,
+      "correctAttempts": 1,
+      "masteryScore": 1,
+      "lastSubmittedAnswer": {
+        "gap-1": "di dalam"
+      },
+      "lastSubmittedAt": "2026-04-17T14:23:15Z",
+      "lastResult": "correct"
+    },
+    {
+      "itemId": "lesson-07-ex-03-item-03",
+      "lessonId": "lesson-07",
+      "exerciseSetId": "lesson-07-ex-03",
+      "attempts": 1,
+      "correctAttempts": 1,
+      "masteryScore": 1,
+      "lastSubmittedAnswer": {
+        "gap-1": "ke"
+      },
+      "lastSubmittedAt": "2026-04-17T14:24:02Z",
+      "lastResult": "correct"
+    },
+    {
+      "itemId": "lesson-07-ex-03-item-04",
+      "lessonId": "lesson-07",
+      "exerciseSetId": "lesson-07-ex-03",
+      "attempts": 1,
+      "correctAttempts": 1,
+      "masteryScore": 1,
+      "lastSubmittedAnswer": {
+        "gap-1": "dari"
+      },
+      "lastSubmittedAt": "2026-04-17T14:24:40Z",
+      "lastResult": "correct"
+    },
+    {
+      "itemId": "lesson-07-ex-03-item-05",
+      "lessonId": "lesson-07",
+      "exerciseSetId": "lesson-07-ex-03",
+      "attempts": 1,
+      "correctAttempts": 0,
+      "masteryScore": 0.2,
+      "lastSubmittedAnswer": {
+        "gap-1": "pada ku"
+      },
+      "lastSubmittedAt": "2026-04-17T14:25:25Z",
+      "lastResult": "incorrect"
+    },
+    {
+      "itemId": "lesson-07-ex-03-item-06",
+      "lessonId": "lesson-07",
+      "exerciseSetId": "lesson-07-ex-03",
+      "attempts": 1,
+      "correctAttempts": 1,
+      "masteryScore": 1,
+      "lastSubmittedAnswer": {
+        "gap-1": "di"
+      },
+      "lastSubmittedAt": "2026-04-17T14:26:02Z",
+      "lastResult": "correct"
+    }
+  ],
+  "unlockedAchievements": [
+    {
+      "achievementId": "first-correct",
+      "unlockedAt": "2026-04-17T14:22:30Z",
+      "progressCurrent": 1,
+      "progressTarget": 1
+    }
+  ],
+  "recentAttempts": [
+    {
+      "attemptId": "attempt-001",
+      "itemId": "lesson-07-ex-03-item-01",
+      "submittedAt": "2026-04-17T14:21:40Z",
+      "submittedAnswer": {
+        "gap-1": "diatas"
+      },
+      "wasCorrect": false,
+      "xpEarned": 0,
+      "responseMs": 6400
+    },
+    {
+      "attemptId": "attempt-002",
+      "itemId": "lesson-07-ex-03-item-01",
+      "submittedAt": "2026-04-17T14:22:30Z",
+      "submittedAnswer": {
+        "gap-1": "di atas"
+      },
+      "wasCorrect": true,
+      "xpEarned": 10,
+      "responseMs": 4800
+    },
+    {
+      "attemptId": "attempt-003",
+      "itemId": "lesson-07-ex-03-item-02",
+      "submittedAt": "2026-04-17T14:23:15Z",
+      "submittedAnswer": {
+        "gap-1": "di dalam"
+      },
+      "wasCorrect": true,
+      "xpEarned": 10,
+      "responseMs": 5100
+    },
+    {
+      "attemptId": "attempt-004",
+      "itemId": "lesson-07-ex-03-item-03",
+      "submittedAt": "2026-04-17T14:24:02Z",
+      "submittedAnswer": {
+        "gap-1": "ke"
+      },
+      "wasCorrect": true,
+      "xpEarned": 8,
+      "responseMs": 3900
+    },
+    {
+      "attemptId": "attempt-005",
+      "itemId": "lesson-07-ex-03-item-04",
+      "submittedAt": "2026-04-17T14:24:40Z",
+      "submittedAnswer": {
+        "gap-1": "dari"
+      },
+      "wasCorrect": true,
+      "xpEarned": 8,
+      "responseMs": 4100
+    },
+    {
+      "attemptId": "attempt-006",
+      "itemId": "lesson-07-ex-03-item-05",
+      "submittedAt": "2026-04-17T14:25:25Z",
+      "submittedAnswer": {
+        "gap-1": "pada ku"
+      },
+      "wasCorrect": false,
+      "xpEarned": 0,
+      "responseMs": 7200
+    },
+    {
+      "attemptId": "attempt-007",
+      "itemId": "lesson-07-ex-03-item-06",
+      "submittedAt": "2026-04-17T14:26:02Z",
+      "submittedAnswer": {
+        "gap-1": "di"
+      },
+      "wasCorrect": true,
+      "xpEarned": 8,
+      "responseMs": 3600
+    }
+  ]
+}

@@ -1,0 +1,173 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Интерактивный тренажёр по индонезийскому языку: упражнения по одному предложению, проверка ответов, XP, серия и достижения."
+    />
+    <meta name="theme-color" content="#0d5c63" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="default" />
+    <title>Bahasa Indonesia Trainer</title>
+    <link rel="manifest" href="./manifest.webmanifest" />
+    <link rel="icon" href="./assets/icon.svg" type="image/svg+xml" />
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <div class="background-glow background-glow--one"></div>
+    <div class="background-glow background-glow--two"></div>
+
+    <div class="app-shell">
+      <header class="hero panel">
+        <div class="hero__eyebrow">Bahasa Indonesia Trainer</div>
+        <div class="hero__content">
+          <div>
+            <h1 class="hero__title">Интерактивный учебник по индонезийскому</h1>
+            <p class="hero__subtitle" id="hero-description">
+              Загрузка урока...
+            </p>
+          </div>
+
+          <div class="hero__controls">
+            <button class="button button--primary" id="continue-button" type="button">
+              Продолжить
+            </button>
+            <button class="button button--ghost" id="install-button" type="button" hidden>
+              Установить
+            </button>
+            <button class="button button--ghost" id="reset-button" type="button">
+              Сбросить прогресс
+            </button>
+          </div>
+        </div>
+      </header>
+
+      <main class="layout">
+        <section class="sidebar">
+          <section class="panel stats-panel">
+            <div class="panel__header">
+              <h2>Прогресс</h2>
+              <p>Хранится локально в браузере этого устройства.</p>
+            </div>
+
+            <div class="stats-grid">
+              <article class="stat-card">
+                <span class="stat-card__label">XP</span>
+                <strong class="stat-card__value" id="stat-xp">0</strong>
+              </article>
+              <article class="stat-card">
+                <span class="stat-card__label">Точность</span>
+                <strong class="stat-card__value" id="stat-accuracy">0%</strong>
+              </article>
+              <article class="stat-card">
+                <span class="stat-card__label">Серия</span>
+                <strong class="stat-card__value" id="stat-streak">0</strong>
+              </article>
+              <article class="stat-card">
+                <span class="stat-card__label">Ранг</span>
+                <strong class="stat-card__value" id="stat-rank">Pemula</strong>
+              </article>
+            </div>
+
+            <div class="level-band">
+              <div class="level-band__label-row">
+                <span>Прогресс уровня</span>
+                <span id="level-band-caption">0 / 120 XP</span>
+              </div>
+              <div class="level-band__track">
+                <div class="level-band__fill" id="level-band-fill"></div>
+              </div>
+            </div>
+          </section>
+
+          <section class="panel">
+            <div class="panel__header">
+              <h2>Наборы урока</h2>
+              <p>Выбирайте блок и проходите его по одному предложению.</p>
+            </div>
+            <div class="set-list" id="set-list"></div>
+          </section>
+
+          <section class="panel">
+            <div class="panel__header">
+              <h2>Достижения</h2>
+              <p>Открываются автоматически по мере прохождения.</p>
+            </div>
+            <div class="achievement-list" id="achievement-list"></div>
+          </section>
+        </section>
+
+        <section class="trainer panel">
+          <div class="trainer__header">
+            <div>
+              <p class="trainer__label" id="set-label">Набор</p>
+              <h2 class="trainer__title" id="set-title">Загрузка...</h2>
+            </div>
+            <div class="trainer__meter">
+              <div class="trainer__meter-caption">
+                <span id="item-position">0 / 0</span>
+                <span id="set-progress-text">0% завершено</span>
+              </div>
+              <div class="trainer__meter-track">
+                <div class="trainer__meter-fill" id="set-progress-fill"></div>
+              </div>
+            </div>
+          </div>
+
+          <div class="trainer__body" id="trainer-body">
+            <div class="prompt-card" id="prompt-card">
+              <div class="prompt-card__eyebrow" id="item-chip">Элемент</div>
+              <div class="prompt-card__prompt" id="prompt-container">
+                <p class="loading-text">Готовим карточку...</p>
+              </div>
+              <div class="prompt-card__hint" id="translation-hint" hidden></div>
+            </div>
+
+            <form class="answer-panel" id="answer-form">
+              <div class="answer-panel__actions">
+                <button class="button button--primary" id="check-button" type="submit">
+                  Проверить
+                </button>
+                <button class="button button--secondary" id="next-button" type="button" disabled>
+                  Следующее предложение
+                </button>
+              </div>
+
+              <div class="feedback" id="feedback" hidden></div>
+
+              <div class="answer-panel__footer">
+                <button class="button button--ghost" id="hint-button" type="button">
+                  Подсказка
+                </button>
+                <button class="button button--ghost" id="show-answer-button" type="button">
+                  Показать ответ
+                </button>
+              </div>
+            </form>
+          </div>
+        </section>
+      </main>
+
+      <section class="panel info-strip">
+        <div>
+          <h2>Онлайн и на телефоне</h2>
+          <p>
+            Это статическое PWA-приложение: его можно выложить онлайн на любой хостинг
+            статических сайтов и открыть с мобильного телефона по ссылке.
+          </p>
+        </div>
+        <div>
+          <h2>Текущее ограничение</h2>
+          <p>
+            Прогресс пока хранится локально на устройстве. Для синхронизации между телефоном
+            и компьютером следующим шагом понадобится небольшой backend.
+          </p>
+        </div>
+      </section>
+    </div>
+
+    <script type="module" src="./app.js"></script>
+  </body>
+</html>

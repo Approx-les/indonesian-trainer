@@ -1,0 +1,12 @@
+﻿{
+    "format":  "base64-chunks",
+    "source":  "intro-lesson-07.normalized-content.json",
+    "files":  [
+                  "intro-lesson-07.normalized-content.part-01.b64",
+                  "intro-lesson-07.normalized-content.part-02.b64",
+                  "intro-lesson-07.normalized-content.part-03.b64",
+                  "intro-lesson-07.normalized-content.part-04.b64",
+                  "intro-lesson-07.normalized-content.part-05.b64",
+                  "intro-lesson-07.normalized-content.part-06.b64"
+              ]
+}

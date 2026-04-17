@@ -1,0 +1,645 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://local.indonesian-trainer/schemas/trainer-content.schema.json",
+  "title": "Indonesian Trainer Content Pack",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schemaVersion",
+    "contentPackId",
+    "locale",
+    "book",
+    "lessons",
+    "achievementCatalog"
+  ],
+  "properties": {
+    "schemaVersion": {
+      "type": "string",
+      "pattern": "^1\\.0\\.\\d+$"
+    },
+    "contentPackId": {
+      "$ref": "#/$defs/idString"
+    },
+    "locale": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "baseLanguage",
+        "explanationLanguage"
+      ],
+      "properties": {
+        "baseLanguage": {
+          "type": "string",
+          "minLength": 2
+        },
+        "explanationLanguage": {
+          "type": "string",
+          "minLength": 2
+        }
+      }
+    },
+    "book": {
+      "$ref": "#/$defs/book"
+    },
+    "importMetadata": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "sourcePdfPath": {
+          "type": "string",
+          "minLength": 1
+        },
+        "audioRootPath": {
+          "type": "string"
+        },
+        "extractorVersion": {
+          "type": "string"
+        },
+        "reviewStatus": {
+          "type": "string",
+          "enum": [
+            "draft",
+            "reviewed",
+            "sample_only"
+          ]
+        },
+        "extractedAt": {
+          "type": "string",
+          "format": "date-time"
+        }
+      }
+    },
+    "lessons": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "$ref": "#/$defs/lesson"
+      }
+    },
+    "achievementCatalog": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/achievement"
+      }
+    }
+  },
+  "$defs": {
+    "idString": {
+      "type": "string",
+      "pattern": "^[a-z0-9]+(?:[-_][a-z0-9]+)*$"
+    },
+    "book": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "id",
+        "title",
+        "authors"
+      ],
+      "properties": {
+        "id": {
+          "$ref": "#/$defs/idString"
+        },
+        "title": {
+          "type": "string",
+          "minLength": 1
+        },
+        "subtitle": {
+          "type": "string"
+        },
+        "authors": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "type": "string",
+            "minLength": 1
+          }
+        },
+        "publisher": {
+          "type": "string"
+        },
+        "year": {
+          "type": "integer",
+          "minimum": 1900,
+          "maximum": 2100
+        },
+        "sourcePdfPath": {
+          "type": "string"
+        },
+        "audioRootPath": {
+          "type": "string"
+        },
+        "copyrightNotice": {
+          "type": "string"
+        }
+      }
+    },
+    "lesson": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "id",
+        "order",
+        "title",
+        "lessonType",
+        "sourcePages",
+        "exerciseSets"
+      ],
+      "properties": {
+        "id": {
+          "$ref": "#/$defs/idString"
+        },
+        "order": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "title": {
+          "type": "string",
+          "minLength": 1
+        },
+        "lessonType": {
+          "type": "string",
+          "enum": [
+            "introductory",
+            "phonetic",
+            "core",
+            "appendix"
+          ]
+        },
+        "sourcePages": {
+          "$ref": "#/$defs/pageRange"
+        },
+        "grammarTopics": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "vocabularyTopics": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "exerciseSets": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "$ref": "#/$defs/exerciseSet"
+          }
+        }
+      }
+    },
+    "pageRange": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "start",
+        "end"
+      ],
+      "properties": {
+        "start": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "end": {
+          "type": "integer",
+          "minimum": 1
+        }
+      }
+    },
+    "exerciseSet": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "id",
+        "order",
+        "title",
+        "instructions",
+        "exerciseType",
+        "interactionMode",
+        "answerMode",
+        "items"
+      ],
+      "properties": {
+        "id": {
+          "$ref": "#/$defs/idString"
+        },
+        "order": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "sourceNumber": {
+          "type": "string"
+        },
+        "title": {
+          "type": "string",
+          "minLength": 1
+        },
+        "instructions": {
+          "type": "string",
+          "minLength": 1
+        },
+        "exerciseType": {
+          "type": "string",
+          "enum": [
+            "fill_in_blank",
+            "translation_ru_to_id",
+            "translation_id_to_ru",
+            "question_answer",
+            "multiple_choice",
+            "word_order",
+            "audio_repeat"
+          ]
+        },
+        "interactionMode": {
+          "type": "string",
+          "enum": [
+            "single_item",
+            "batch"
+          ]
+        },
+        "answerMode": {
+          "type": "string",
+          "enum": [
+            "exact",
+            "normalized",
+            "manual_review",
+            "hybrid"
+          ]
+        },
+        "skillTags": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "ui": {
+          "$ref": "#/$defs/uiConfig"
+        },
+        "sourcePages": {
+          "$ref": "#/$defs/pageRange"
+        },
+        "items": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "$ref": "#/$defs/item"
+          }
+        }
+      }
+    },
+    "uiConfig": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "showOneItemAtATime": {
+          "type": "boolean"
+        },
+        "shuffleItems": {
+          "type": "boolean"
+        },
+        "revealCorrectAnswer": {
+          "type": "boolean"
+        },
+        "allowHints": {
+          "type": "boolean"
+        }
+      }
+    },
+    "item": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "id",
+        "order",
+        "sourceText",
+        "display",
+        "responseSlots",
+        "difficulty",
+        "xpReward"
+      ],
+      "properties": {
+        "id": {
+          "$ref": "#/$defs/idString"
+        },
+        "order": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "sourceText": {
+          "type": "string",
+          "minLength": 1
+        },
+        "display": {
+          "$ref": "#/$defs/display"
+        },
+        "responseSlots": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "$ref": "#/$defs/responseSlot"
+          }
+        },
+        "hints": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "explanation": {
+          "type": "string"
+        },
+        "difficulty": {
+          "type": "string",
+          "enum": [
+            "easy",
+            "medium",
+            "hard"
+          ]
+        },
+        "xpReward": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "tags": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "audio": {
+          "$ref": "#/$defs/audioCue"
+        }
+      }
+    },
+    "display": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "prompt",
+        "segments"
+      ],
+      "properties": {
+        "prompt": {
+          "type": "string",
+          "minLength": 1
+        },
+        "translationHint": {
+          "type": "string"
+        },
+        "segments": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "$ref": "#/$defs/segment"
+          }
+        }
+      }
+    },
+    "segment": {
+      "oneOf": [
+        {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "type",
+            "text"
+          ],
+          "properties": {
+            "type": {
+              "const": "text"
+            },
+            "text": {
+              "type": "string"
+            }
+          }
+        },
+        {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "type",
+            "slotId"
+          ],
+          "properties": {
+            "type": {
+              "const": "gap"
+            },
+            "slotId": {
+              "$ref": "#/$defs/idString"
+            },
+            "placeholder": {
+              "type": "string"
+            },
+            "width": {
+              "type": "integer",
+              "minimum": 1
+            }
+          }
+        }
+      ]
+    },
+    "responseSlot": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "slotId",
+        "inputType",
+        "matchStrategy",
+        "acceptedAnswers"
+      ],
+      "properties": {
+        "slotId": {
+          "$ref": "#/$defs/idString"
+        },
+        "label": {
+          "type": "string"
+        },
+        "inputType": {
+          "type": "string",
+          "enum": [
+            "text",
+            "textarea",
+            "choice"
+          ]
+        },
+        "matchStrategy": {
+          "type": "string",
+          "enum": [
+            "exact",
+            "exact_normalized",
+            "contains_all_tokens",
+            "manual_review"
+          ]
+        },
+        "normalizationSteps": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "enum": [
+              "trim",
+              "collapse_spaces",
+              "lowercase",
+              "strip_terminal_punctuation",
+              "normalize_unicode"
+            ]
+          }
+        },
+        "acceptedAnswers": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "$ref": "#/$defs/answerVariant"
+          }
+        },
+        "options": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/choiceOption"
+          }
+        },
+        "manualReviewRequired": {
+          "type": "boolean"
+        }
+      }
+    },
+    "answerVariant": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "value"
+      ],
+      "properties": {
+        "value": {
+          "type": "string",
+          "minLength": 1
+        },
+        "aliases": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          }
+        },
+        "isPrimary": {
+          "type": "boolean"
+        },
+        "comment": {
+          "type": "string"
+        }
+      }
+    },
+    "choiceOption": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "id",
+        "label"
+      ],
+      "properties": {
+        "id": {
+          "$ref": "#/$defs/idString"
+        },
+        "label": {
+          "type": "string",
+          "minLength": 1
+        }
+      }
+    },
+    "audioCue": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "file"
+      ],
+      "properties": {
+        "file": {
+          "type": "string",
+          "minLength": 1
+        },
+        "startMs": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "endMs": {
+          "type": "integer",
+          "minimum": 0
+        }
+      }
+    },
+    "achievement": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "id",
+        "name",
+        "description",
+        "trigger"
+      ],
+      "properties": {
+        "id": {
+          "$ref": "#/$defs/idString"
+        },
+        "name": {
+          "type": "string",
+          "minLength": 1
+        },
+        "description": {
+          "type": "string",
+          "minLength": 1
+        },
+        "icon": {
+          "type": "string"
+        },
+        "trigger": {
+          "$ref": "#/$defs/achievementTrigger"
+        }
+      }
+    },
+    "achievementTrigger": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "metric",
+        "operator",
+        "target",
+        "scope"
+      ],
+      "properties": {
+        "metric": {
+          "type": "string",
+          "enum": [
+            "correct_answers_total",
+            "correct_streak",
+            "lesson_completed",
+            "exercise_set_completed",
+            "accuracy_threshold"
+          ]
+        },
+        "operator": {
+          "type": "string",
+          "enum": [
+            ">=",
+            "=="
+          ]
+        },
+        "target": {
+          "type": "number",
+          "minimum": 0
+        },
+        "scope": {
+          "type": "string",
+          "enum": [
+            "global",
+            "lesson",
+            "exercise_set"
+          ]
+        },
+        "scopeRefId": {
+          "$ref": "#/$defs/idString"
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,296 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://local.indonesian-trainer/schemas/trainer-progress.schema.json",
+  "title": "Indonesian Trainer Progress Snapshot",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schemaVersion",
+    "contentPackId",
+    "userProfile",
+    "stats",
+    "lessonProgress",
+    "itemProgress",
+    "unlockedAchievements",
+    "recentAttempts"
+  ],
+  "properties": {
+    "schemaVersion": {
+      "type": "string",
+      "pattern": "^1\\.0\\.\\d+$"
+    },
+    "contentPackId": {
+      "$ref": "#/$defs/idString"
+    },
+    "userProfile": {
+      "$ref": "#/$defs/userProfile"
+    },
+    "stats": {
+      "$ref": "#/$defs/stats"
+    },
+    "lessonProgress": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/lessonProgress"
+      }
+    },
+    "itemProgress": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/itemProgress"
+      }
+    },
+    "unlockedAchievements": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/unlockedAchievement"
+      }
+    },
+    "recentAttempts": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/attempt"
+      }
+    }
+  },
+  "$defs": {
+    "idString": {
+      "type": "string",
+      "pattern": "^[a-z0-9]+(?:[-_][a-z0-9]+)*$"
+    },
+    "userProfile": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "userId",
+        "displayName",
+        "startedAt"
+      ],
+      "properties": {
+        "userId": {
+          "$ref": "#/$defs/idString"
+        },
+        "displayName": {
+          "type": "string",
+          "minLength": 1
+        },
+        "startedAt": {
+          "type": "string",
+          "format": "date-time"
+        }
+      }
+    },
+    "stats": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "answersSubmitted",
+        "answersCorrect",
+        "accuracy",
+        "xp",
+        "currentStreak",
+        "bestStreak"
+      ],
+      "properties": {
+        "answersSubmitted": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "answersCorrect": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "accuracy": {
+          "type": "number",
+          "minimum": 0,
+          "maximum": 1
+        },
+        "xp": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "currentStreak": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "bestStreak": {
+          "type": "integer",
+          "minimum": 0
+        }
+      }
+    },
+    "lessonProgress": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "lessonId",
+        "status",
+        "accuracy",
+        "xpEarned",
+        "masteredItemCount"
+      ],
+      "properties": {
+        "lessonId": {
+          "$ref": "#/$defs/idString"
+        },
+        "status": {
+          "type": "string",
+          "enum": [
+            "not_started",
+            "in_progress",
+            "completed"
+          ]
+        },
+        "startedAt": {
+          "type": "string",
+          "format": "date-time"
+        },
+        "completedAt": {
+          "type": "string",
+          "format": "date-time"
+        },
+        "accuracy": {
+          "type": "number",
+          "minimum": 0,
+          "maximum": 1
+        },
+        "xpEarned": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "masteredItemCount": {
+          "type": "integer",
+          "minimum": 0
+        }
+      }
+    },
+    "itemProgress": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "itemId",
+        "lessonId",
+        "exerciseSetId",
+        "attempts",
+        "correctAttempts",
+        "masteryScore",
+        "lastResult"
+      ],
+      "properties": {
+        "itemId": {
+          "$ref": "#/$defs/idString"
+        },
+        "lessonId": {
+          "$ref": "#/$defs/idString"
+        },
+        "exerciseSetId": {
+          "$ref": "#/$defs/idString"
+        },
+        "attempts": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "correctAttempts": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "masteryScore": {
+          "type": "number",
+          "minimum": 0,
+          "maximum": 1
+        },
+        "lastSubmittedAnswer": {
+          "type": "object",
+          "additionalProperties": {
+            "type": "string"
+          }
+        },
+        "lastSubmittedAt": {
+          "type": "string",
+          "format": "date-time"
+        },
+        "lastResult": {
+          "type": "string",
+          "enum": [
+            "correct",
+            "incorrect",
+            "manual_review"
+          ]
+        },
+        "nextReviewAt": {
+          "type": "string",
+          "format": "date-time"
+        }
+      }
+    },
+    "unlockedAchievement": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "achievementId",
+        "unlockedAt",
+        "progressCurrent",
+        "progressTarget"
+      ],
+      "properties": {
+        "achievementId": {
+          "$ref": "#/$defs/idString"
+        },
+        "unlockedAt": {
+          "type": "string",
+          "format": "date-time"
+        },
+        "progressCurrent": {
+          "type": "number",
+          "minimum": 0
+        },
+        "progressTarget": {
+          "type": "number",
+          "minimum": 0
+        }
+      }
+    },
+    "attempt": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "attemptId",
+        "itemId",
+        "submittedAt",
+        "submittedAnswer",
+        "wasCorrect",
+        "xpEarned",
+        "responseMs"
+      ],
+      "properties": {
+        "attemptId": {
+          "$ref": "#/$defs/idString"
+        },
+        "itemId": {
+          "$ref": "#/$defs/idString"
+        },
+        "submittedAt": {
+          "type": "string",
+          "format": "date-time"
+        },
+        "submittedAnswer": {
+          "type": "object",
+          "additionalProperties": {
+            "type": "string"
+          }
+        },
+        "wasCorrect": {
+          "type": "boolean"
+        },
+        "xpEarned": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "responseMs": {
+          "type": "integer",
+          "minimum": 0
+        }
+      }
+    }
+  }
+}
